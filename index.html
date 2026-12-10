@@ -1,0 +1,3529 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>DEMO ÉCOLE — Complexe Scolaire Privé Bilingue à Porto-Novo, Bénin</title>
+  <meta name="description" content="Site vitrine de démonstration pour DEMO ÉCOLE, complexe scolaire privé bilingue français-anglais (Maternelle, Primaire, Collège) à Porto-Novo, Bénin.">
+  <meta property="og:title" content="DEMO ÉCOLE — Complexe Scolaire Privé Bilingue | Porto-Novo">
+  <meta property="og:description" content="Découvrez un établissement sérieux, chaleureux et moderne : visite virtuelle 360°, simulateur de frais en FCFA et inscriptions en ligne.">
+  <meta property="og:type" content="website">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700&family=Poppins:wght@600;700&display=swap" rel="stylesheet">
+
+  <style>
+    :root {
+      --navy: #0F2A4A;
+      --navy-deep: #091B30;
+      --navy-soft: #1B3D66;
+      --gold: #F4B400;
+      --gold-hover: #DDA200;
+      --gold-soft: #FFF7DE;
+      --white: #FFFFFF;
+      --bg-light: #F5F7FA;
+      --surface-alt: #EDF1F7;
+      --ink: #132235;
+      --ink-muted: #4E6075;
+      --border: rgba(15, 42, 74, 0.10);
+      --border-strong: rgba(15, 42, 74, 0.18);
+      --whatsapp: #1D8F4E;
+      --whatsapp-hover: #177540;
+      --radius-sm: 8px;
+      --radius-md: 12px;
+      --radius-lg: 16px;
+      --shadow-sm: 0 4px 16px rgba(15, 42, 74, 0.06);
+      --shadow-md: 0 14px 36px rgba(15, 42, 74, 0.10);
+      --container: 1180px;
+      --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      -webkit-text-size-adjust: 100%;
+    }
+
+    body {
+      margin: 0;
+      font-family: 'Nunito', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+      font-size: 16px;
+      line-height: 1.65;
+      color: var(--ink);
+      background-color: var(--white);
+      overflow-x: hidden;
+    }
+
+    h1, h2, h3, h4 {
+      font-family: 'Poppins', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+      margin: 0;
+      line-height: 1.22;
+      letter-spacing: -0.02em;
+      color: var(--navy);
+      text-wrap: balance;
+    }
+
+    p {
+      margin: 0;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    button {
+      font-family: inherit;
+      cursor: pointer;
+    }
+
+    img {
+      display: block;
+      max-width: 100%;
+    }
+
+    .tabular {
+      font-variant-numeric: tabular-nums;
+    }
+
+    .sr-only {
+      position: absolute;
+      width: 1px;
+      height: 1px;
+      padding: 0;
+      margin: -1px;
+      overflow: hidden;
+      clip: rect(0, 0, 0, 0);
+      white-space: nowrap;
+      border: 0;
+    }
+
+    :focus-visible {
+      outline: 2px solid var(--gold);
+      outline-offset: 3px;
+    }
+
+    .container {
+      width: 100%;
+      max-width: var(--container);
+      margin-inline: auto;
+      padding-inline: 20px;
+    }
+
+    .section {
+      padding-block: 72px;
+    }
+
+    .section--light {
+      background-color: var(--bg-light);
+    }
+
+    .section--navy {
+      background-color: var(--navy);
+      color: var(--white);
+    }
+
+    .section--navy h2,
+    .section--navy h3 {
+      color: var(--white);
+    }
+
+    .section-head {
+      max-width: 680px;
+      margin-bottom: 40px;
+    }
+
+    .section-head--center {
+      margin-inline: auto;
+      text-align: center;
+    }
+
+    .section-kicker {
+      display: block;
+      font-size: 0.875rem;
+      font-weight: 700;
+      color: #9C6F00;
+      margin-bottom: 8px;
+      letter-spacing: 0.01em;
+    }
+
+    .section--navy .section-kicker {
+      color: var(--gold);
+    }
+
+    .section-title {
+      font-size: clamp(1.65rem, 3vw, 2.35rem);
+      font-weight: 700;
+      margin-bottom: 12px;
+    }
+
+    .section-lead {
+      font-size: 1.05rem;
+      color: var(--ink-muted);
+      max-width: 62ch;
+    }
+
+    .section--navy .section-lead {
+      color: rgba(255, 255, 255, 0.82);
+    }
+
+    .section-head--center .section-lead {
+      margin-inline: auto;
+    }
+
+    /* 1. Bandeau de démonstration */
+    .demo-banner {
+      background-color: var(--navy-deep);
+      color: rgba(255, 255, 255, 0.94);
+      border-bottom: 2px solid var(--gold);
+      font-size: 0.82rem;
+      font-weight: 600;
+      text-align: center;
+      padding: 7px 16px;
+      line-height: 1.35;
+    }
+
+    .demo-banner strong {
+      color: var(--gold);
+      font-weight: 700;
+    }
+
+    /* 2. En-tête minimal (contrat 3 zones) */
+    .site-header {
+      position: sticky;
+      top: 0;
+      z-index: 90;
+      background-color: rgba(255, 255, 255, 0.97);
+      border-bottom: 1px solid var(--border);
+      transition: box-shadow 180ms var(--ease-out);
+    }
+
+    .site-header.is-scrolled {
+      box-shadow: var(--shadow-sm);
+    }
+
+    .header-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 32px;
+      min-height: 60px;
+    }
+
+    .brand-wordmark {
+      font-family: 'Poppins', sans-serif;
+      font-size: 1.2rem;
+      font-weight: 700;
+      color: var(--navy);
+      white-space: nowrap;
+      flex-shrink: 0;
+      letter-spacing: -0.02em;
+    }
+
+    .primary-nav {
+      display: none;
+      align-items: center;
+      gap: 28px;
+    }
+
+    .primary-nav a {
+      font-size: 0.94rem;
+      font-weight: 600;
+      color: var(--ink-muted);
+      white-space: nowrap;
+      flex-shrink: 0;
+      position: relative;
+      padding-block: 6px;
+      transition: color 160ms var(--ease-out);
+    }
+
+    .primary-nav a::after {
+      content: "";
+      position: absolute;
+      left: 0;
+      right: 0;
+      bottom: 2px;
+      height: 2px;
+      background-color: var(--gold);
+      transform: scaleX(0);
+      transform-origin: left;
+      transition: transform 180ms var(--ease-out);
+    }
+
+    .primary-nav a:hover {
+      color: var(--navy);
+    }
+
+    .primary-nav a:hover::after {
+      transform: scaleX(1);
+    }
+
+    .header-actions {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      flex-shrink: 0;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      min-height: 44px;
+      padding: 10px 20px;
+      border-radius: var(--radius-sm);
+      border: 1px solid transparent;
+      font-size: 0.94rem;
+      font-weight: 700;
+      line-height: 1.2;
+      white-space: nowrap;
+      flex-shrink: 0;
+      transition: background-color 180ms var(--ease-out), color 180ms var(--ease-out), border-color 180ms var(--ease-out), transform 180ms var(--ease-out);
+    }
+
+    .btn:active {
+      transform: translateY(1px);
+    }
+
+    .btn--gold {
+      background-color: var(--gold);
+      color: var(--navy-deep);
+    }
+
+    .btn--gold:hover {
+      background-color: var(--gold-hover);
+    }
+
+    .btn--navy {
+      background-color: var(--navy);
+      color: var(--white);
+    }
+
+    .btn--navy:hover {
+      background-color: var(--navy-soft);
+    }
+
+    .btn--outline-white {
+      background-color: rgba(255, 255, 255, 0.10);
+      color: var(--white);
+      border-color: rgba(255, 255, 255, 0.48);
+    }
+
+    .btn--outline-white:hover {
+      background-color: rgba(255, 255, 255, 0.20);
+      border-color: var(--white);
+    }
+
+    .btn--outline-navy {
+      background-color: transparent;
+      color: var(--navy);
+      border-color: var(--border-strong);
+    }
+
+    .btn--outline-navy:hover {
+      background-color: var(--bg-light);
+      border-color: var(--navy);
+    }
+
+    .btn--whatsapp {
+      background-color: var(--whatsapp);
+      color: var(--white);
+    }
+
+    .btn--whatsapp:hover {
+      background-color: var(--whatsapp-hover);
+    }
+
+    .header-cta {
+      display: none;
+    }
+
+    .menu-toggle {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 44px;
+      height: 44px;
+      border-radius: var(--radius-sm);
+      border: 1px solid var(--border-strong);
+      background-color: var(--white);
+      color: var(--navy);
+    }
+
+    .mobile-drawer {
+      display: none;
+      border-top: 1px solid var(--border);
+      background-color: var(--white);
+      padding: 16px 20px 20px;
+    }
+
+    .mobile-drawer.is-open {
+      display: block;
+    }
+
+    .mobile-drawer nav {
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+      margin-bottom: 14px;
+    }
+
+    .mobile-drawer nav a {
+      padding: 10px 8px;
+      font-weight: 700;
+      color: var(--navy);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .mobile-drawer nav a:last-child {
+      border-bottom: none;
+    }
+
+    /* 3. Accueil plein écran + Three.js */
+    .hero {
+      position: relative;
+      min-height: calc(100svh - 96px);
+      min-height: 600px;
+      display: flex;
+      align-items: center;
+      background-color: var(--navy);
+      color: var(--white);
+      overflow: hidden;
+      padding-block: 56px 64px;
+    }
+
+    .hero-media {
+      position: absolute;
+      inset: 0;
+      z-index: 0;
+      background: linear-gradient(135deg, #091B30 0%, #0F2A4A 52%, #1D4B82 100%);
+    }
+
+    .hero-media img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center 28%;
+      opacity: 0.42;
+      transition: opacity 350ms ease;
+    }
+
+    .hero-media.is-fallback img {
+      display: none;
+    }
+
+    .hero-scrim {
+      position: absolute;
+      inset: 0;
+      z-index: 1;
+      background: linear-gradient(
+        102deg,
+        rgba(9, 27, 48, 0.94) 0%,
+        rgba(15, 42, 74, 0.84) 48%,
+        rgba(15, 42, 74, 0.56) 100%
+      );
+    }
+
+    .hero-3d-layer {
+      position: absolute;
+      inset: 0;
+      z-index: 2;
+      pointer-events: none;
+      opacity: 0;
+      transition: opacity 450ms ease;
+    }
+
+    .hero-3d-layer.is-ready {
+      opacity: 1;
+    }
+
+    .hero-content {
+      position: relative;
+      z-index: 3;
+      width: 100%;
+    }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 36px;
+      align-items: center;
+    }
+
+    .hero-text {
+      max-width: 650px;
+    }
+
+    .hero-meta {
+      font-size: 0.92rem;
+      font-weight: 700;
+      color: var(--gold);
+      margin-bottom: 14px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .hero-title {
+      color: var(--white);
+      font-size: clamp(2.1rem, 4.3vw, 3.55rem);
+      font-weight: 700;
+      line-height: 1.14;
+      margin-bottom: 18px;
+    }
+
+    .hero-title span {
+      color: var(--gold);
+    }
+
+    .hero-desc {
+      font-size: clamp(1rem, 1.4vw, 1.15rem);
+      color: rgba(255, 255, 255, 0.90);
+      max-width: 56ch;
+      margin-bottom: 28px;
+    }
+
+    .hero-cta-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 14px;
+      margin-bottom: 28px;
+    }
+
+    .hero-trust {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 10px 18px;
+      font-size: 0.9rem;
+      color: rgba(255, 255, 255, 0.80);
+      padding-top: 20px;
+      border-top: 1px solid rgba(255, 255, 255, 0.16);
+    }
+
+    .hero-photo-frame {
+      display: none;
+      position: relative;
+      border-radius: var(--radius-lg);
+      overflow: hidden;
+      border: 1px solid rgba(255, 255, 255, 0.18);
+      box-shadow: 0 24px 54px rgba(0, 0, 0, 0.35);
+      aspect-ratio: 4 / 3;
+      background: linear-gradient(135deg, #173B66 0%, #0F2A4A 65%, #3C3210 100%);
+    }
+
+    .hero-photo-frame img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center 22%;
+    }
+
+    .hero-photo-caption {
+      position: absolute;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      padding: 28px 18px 14px;
+      background: linear-gradient(to top, rgba(9, 27, 48, 0.90) 0%, rgba(9, 27, 48, 0) 100%);
+      font-size: 0.85rem;
+      color: rgba(255, 255, 255, 0.92);
+      font-weight: 600;
+    }
+
+    /* Conteneur image avec dégradé de secours si fichier absent */
+    .media-box {
+      position: relative;
+      overflow: hidden;
+      background: linear-gradient(135deg, #0F2A4A 0%, #1E4D82 60%, #D9A100 130%);
+    }
+
+    .media-box--warm {
+      background: linear-gradient(135deg, #123359 0%, #275A91 58%, #F4B400 135%);
+    }
+
+    .media-box img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: transform 350ms var(--ease-out);
+    }
+
+    .media-fallback-label {
+      display: none;
+      position: absolute;
+      inset: 0;
+      padding: 20px;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      color: var(--white);
+      gap: 8px;
+    }
+
+    .media-box.is-fallback img {
+      display: none;
+    }
+
+    .media-box.is-fallback .media-fallback-label {
+      display: flex;
+    }
+
+    /* 4. Chiffres clés */
+    .stats-band {
+      background-color: var(--white);
+      border-bottom: 1px solid var(--border);
+      padding-block: 48px;
+    }
+
+    .stats-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 24px;
+    }
+
+    .stat-item {
+      padding: 18px 16px;
+      border-radius: var(--radius-md);
+      background-color: var(--bg-light);
+      border: 1px solid var(--border);
+    }
+
+    .stat-value {
+      font-family: 'Poppins', sans-serif;
+      font-size: clamp(1.9rem, 3.2vw, 2.65rem);
+      font-weight: 700;
+      color: var(--navy);
+      line-height: 1.1;
+      margin-bottom: 6px;
+    }
+
+    .stat-value span {
+      color: #B37E00;
+    }
+
+    .stat-label {
+      font-weight: 700;
+      font-size: 0.96rem;
+      color: var(--ink);
+    }
+
+    .stat-sub {
+      font-size: 0.84rem;
+      color: var(--ink-muted);
+      margin-top: 2px;
+    }
+
+    .stats-note {
+      margin-top: 18px;
+      font-size: 0.84rem;
+      color: var(--ink-muted);
+      text-align: center;
+    }
+
+    /* 5. Nos niveaux (inclinaison 3D au survol) */
+    .levels-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 24px;
+      perspective: 1200px;
+    }
+
+    .level-card {
+      background-color: var(--white);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-lg);
+      padding: 28px;
+      box-shadow: var(--shadow-sm);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      transform-style: preserve-3d;
+      transition: transform 200ms var(--ease-out), box-shadow 200ms var(--ease-out), border-color 200ms var(--ease-out);
+      will-change: transform;
+    }
+
+    .level-card:hover {
+      box-shadow: var(--shadow-md);
+      border-color: rgba(244, 180, 0, 0.55);
+    }
+
+    .level-age {
+      font-size: 0.86rem;
+      font-weight: 700;
+      color: #9C6F00;
+      margin-bottom: 6px;
+    }
+
+    .level-title {
+      font-size: 1.45rem;
+      margin-bottom: 10px;
+    }
+
+    .level-price {
+      font-family: 'Poppins', sans-serif;
+      font-size: 1.3rem;
+      font-weight: 700;
+      color: var(--navy);
+      padding-block: 12px;
+      margin-block: 14px;
+      border-top: 1px solid var(--border);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .level-price span {
+      font-family: 'Nunito', sans-serif;
+      font-size: 0.88rem;
+      font-weight: 600;
+      color: var(--ink-muted);
+    }
+
+    .level-list {
+      list-style: none;
+      padding: 0;
+      margin: 0 0 22px;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      color: var(--ink-muted);
+      font-size: 0.95rem;
+    }
+
+    .level-list li {
+      padding-left: 18px;
+      position: relative;
+    }
+
+    .level-list li::before {
+      content: "";
+      position: absolute;
+      left: 0;
+      top: 0.58em;
+      width: 7px;
+      height: 7px;
+      border-radius: 50%;
+      background-color: var(--gold);
+    }
+
+    /* 6. Frise "Une journée à l'école" */
+    .timeline {
+      position: relative;
+      max-width: 820px;
+      margin-inline: auto;
+      display: flex;
+      flex-direction: column;
+      gap: 20px;
+    }
+
+    .timeline::before {
+      content: "";
+      position: absolute;
+      left: 22px;
+      top: 12px;
+      bottom: 12px;
+      width: 2px;
+      background-color: var(--border-strong);
+    }
+
+    .timeline-item {
+      position: relative;
+      padding-left: 60px;
+      opacity: 1;
+      transform: translateY(0);
+      transition: opacity 420ms var(--ease-out), transform 420ms var(--ease-out);
+    }
+
+    .js-reveal .timeline-item {
+      opacity: 0;
+      transform: translateY(18px);
+    }
+
+    .js-reveal .timeline-item.is-visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    .timeline-time {
+      position: absolute;
+      left: 0;
+      top: 14px;
+      width: 46px;
+      height: 46px;
+      border-radius: 50%;
+      background-color: var(--navy);
+      color: var(--gold);
+      font-family: 'Poppins', sans-serif;
+      font-size: 0.76rem;
+      font-weight: 700;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      border: 3px solid var(--white);
+      box-shadow: var(--shadow-sm);
+    }
+
+    .timeline-card {
+      background-color: var(--white);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      padding: 18px 22px;
+    }
+
+    .timeline-card h3 {
+      font-size: 1.08rem;
+      margin-bottom: 4px;
+    }
+
+    .timeline-card p {
+      font-size: 0.94rem;
+      color: var(--ink-muted);
+    }
+
+    /* 7. Visite virtuelle 360° Three.js */
+    .tour-shell {
+      background-color: var(--navy-deep);
+      border-radius: var(--radius-lg);
+      border: 1px solid rgba(255, 255, 255, 0.14);
+      overflow: hidden;
+      box-shadow: var(--shadow-md);
+    }
+
+    .tour-toolbar {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      padding: 14px 18px;
+      background-color: rgba(9, 27, 48, 0.95);
+      border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+    }
+
+    .tour-tabs {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    .tour-tab {
+      min-height: 40px;
+      padding: 8px 16px;
+      border-radius: var(--radius-sm);
+      border: 1px solid rgba(255, 255, 255, 0.22);
+      background-color: rgba(255, 255, 255, 0.06);
+      color: rgba(255, 255, 255, 0.88);
+      font-size: 0.88rem;
+      font-weight: 700;
+      white-space: nowrap;
+      transition: background-color 160ms var(--ease-out), color 160ms var(--ease-out), border-color 160ms var(--ease-out);
+    }
+
+    .tour-tab.is-active {
+      background-color: var(--gold);
+      color: var(--navy-deep);
+      border-color: var(--gold);
+    }
+
+    .tour-hint {
+      font-size: 0.84rem;
+      color: rgba(255, 255, 255, 0.78);
+    }
+
+    .tour-viewport {
+      position: relative;
+      width: 100%;
+      height: 430px;
+      background: linear-gradient(135deg, #0C233E 0%, #1B487B 60%, #3E3920 100%);
+      cursor: grab;
+      touch-action: pan-y;
+      user-select: none;
+      overflow: hidden;
+    }
+
+    .tour-viewport:active {
+      cursor: grabbing;
+    }
+
+    .tour-canvas-mount {
+      position: absolute;
+      inset: 0;
+    }
+
+    .tour-hotspot {
+      position: absolute;
+      z-index: 5;
+      transform: translate(-50%, -50%);
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      min-height: 40px;
+      padding: 7px 14px;
+      border-radius: var(--radius-sm);
+      border: 1px solid var(--gold);
+      background-color: rgba(9, 27, 48, 0.90);
+      color: var(--white);
+      font-size: 0.84rem;
+      font-weight: 700;
+      white-space: nowrap;
+      box-shadow: 0 8px 20px rgba(0, 0, 0, 0.35);
+      transition: background-color 150ms ease, transform 150ms ease;
+    }
+
+    .tour-hotspot:hover,
+    .tour-hotspot.is-active {
+      background-color: var(--gold);
+      color: var(--navy-deep);
+    }
+
+    .tour-info-bar {
+      padding: 16px 20px;
+      background-color: #0D2542;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      border-top: 1px solid rgba(255, 255, 255, 0.12);
+    }
+
+    .tour-info-bar strong {
+      color: var(--gold);
+      font-family: 'Poppins', sans-serif;
+    }
+
+    .tour-info-bar p {
+      color: rgba(255, 255, 255, 0.85);
+      font-size: 0.92rem;
+    }
+
+    /* 8. Simulateur de frais de scolarité */
+    .simulator-wrap {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 28px;
+      background-color: var(--white);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-lg);
+      padding: 28px;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .sim-group {
+      margin-bottom: 24px;
+    }
+
+    .sim-group:last-child {
+      margin-bottom: 0;
+    }
+
+    .sim-label {
+      display: block;
+      font-family: 'Poppins', sans-serif;
+      font-size: 0.98rem;
+      font-weight: 600;
+      color: var(--navy);
+      margin-bottom: 10px;
+    }
+
+    .sim-options {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 10px;
+    }
+
+    .sim-btn {
+      min-height: 48px;
+      padding: 10px 12px;
+      border-radius: var(--radius-sm);
+      border: 1px solid var(--border-strong);
+      background-color: var(--bg-light);
+      color: var(--navy);
+      font-weight: 700;
+      font-size: 0.9rem;
+      text-align: center;
+      transition: background-color 160ms ease, border-color 160ms ease, color 160ms ease;
+    }
+
+    .sim-btn.is-selected {
+      background-color: var(--navy);
+      color: var(--white);
+      border-color: var(--navy);
+    }
+
+    .sim-stepper {
+      display: inline-flex;
+      align-items: center;
+      gap: 16px;
+      background-color: var(--bg-light);
+      border: 1px solid var(--border-strong);
+      border-radius: var(--radius-sm);
+      padding: 6px 10px;
+    }
+
+    .sim-step-btn {
+      width: 40px;
+      height: 40px;
+      border-radius: 6px;
+      border: 1px solid var(--border-strong);
+      background-color: var(--white);
+      color: var(--navy);
+      font-size: 1.25rem;
+      font-weight: 700;
+      line-height: 1;
+    }
+
+    .sim-step-btn:hover {
+      background-color: var(--gold-soft);
+      border-color: var(--gold);
+    }
+
+    .sim-count {
+      min-width: 90px;
+      text-align: center;
+      font-weight: 700;
+      color: var(--navy);
+    }
+
+    .sim-result {
+      background-color: var(--navy);
+      color: var(--white);
+      border-radius: var(--radius-md);
+      padding: 26px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 20px;
+    }
+
+    .sim-result-kicker {
+      font-size: 0.88rem;
+      color: var(--gold);
+      font-weight: 700;
+      margin-bottom: 4px;
+    }
+
+    .sim-total {
+      font-family: 'Poppins', sans-serif;
+      font-size: clamp(2rem, 3.6vw, 2.75rem);
+      font-weight: 700;
+      color: var(--white);
+      line-height: 1.15;
+    }
+
+    .sim-breakdown {
+      border-top: 1px solid rgba(255, 255, 255, 0.16);
+      padding-top: 14px;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      font-size: 0.92rem;
+      color: rgba(255, 255, 255, 0.88);
+    }
+
+    .sim-row {
+      display: flex;
+      justify-content: space-between;
+      gap: 12px;
+    }
+
+    .sim-discount-row {
+      color: var(--gold);
+      font-weight: 700;
+    }
+
+    /* 9. Équipe pédagogique */
+    .team-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 22px;
+    }
+
+    .team-card {
+      background-color: var(--white);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      overflow: hidden;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .team-photo {
+      aspect-ratio: 4 / 3;
+    }
+
+    .team-body {
+      padding: 20px;
+    }
+
+    .team-role {
+      font-size: 0.85rem;
+      font-weight: 700;
+      color: #9C6F00;
+      margin-bottom: 4px;
+    }
+
+    .team-name {
+      font-size: 1.15rem;
+      margin-bottom: 8px;
+    }
+
+    .team-bio {
+      font-size: 0.92rem;
+      color: var(--ink-muted);
+    }
+
+    /* 10. Galerie plein écran */
+    .gallery-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 18px;
+    }
+
+    .gallery-card {
+      position: relative;
+      border-radius: var(--radius-md);
+      overflow: hidden;
+      border: 1px solid var(--border);
+      aspect-ratio: 4 / 3;
+      padding: 0;
+      background-color: var(--navy);
+      text-align: left;
+    }
+
+    .gallery-card:hover img {
+      transform: scale(1.04);
+    }
+
+    .gallery-caption {
+      position: absolute;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      padding: 36px 18px 14px;
+      background: linear-gradient(to top, rgba(9, 27, 48, 0.92) 0%, rgba(9, 27, 48, 0) 100%);
+      color: var(--white);
+    }
+
+    .gallery-caption strong {
+      display: block;
+      font-family: 'Poppins', sans-serif;
+      font-size: 1rem;
+      margin-bottom: 2px;
+    }
+
+    .gallery-caption span {
+      font-size: 0.85rem;
+      color: rgba(255, 255, 255, 0.84);
+    }
+
+    /* Lightbox plein écran */
+    .lightbox {
+      position: fixed;
+      inset: 0;
+      z-index: 200;
+      background-color: rgba(9, 27, 48, 0.95);
+      display: none;
+      flex-direction: column;
+      justify-content: space-between;
+      padding: 18px 20px;
+      color: var(--white);
+    }
+
+    .lightbox.is-open {
+      display: flex;
+    }
+
+    .lightbox-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+    }
+
+    .lightbox-counter {
+      font-weight: 700;
+      color: var(--gold);
+    }
+
+    .lightbox-close,
+    .lightbox-nav {
+      min-width: 44px;
+      min-height: 44px;
+      padding: 8px 14px;
+      border-radius: var(--radius-sm);
+      border: 1px solid rgba(255, 255, 255, 0.25);
+      background-color: rgba(255, 255, 255, 0.10);
+      color: var(--white);
+      font-weight: 700;
+    }
+
+    .lightbox-close:hover,
+    .lightbox-nav:hover {
+      background-color: var(--gold);
+      color: var(--navy-deep);
+      border-color: var(--gold);
+    }
+
+    .lightbox-stage {
+      flex: 1;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 16px;
+      min-height: 0;
+      padding-block: 16px;
+    }
+
+    .lightbox-media {
+      max-width: 980px;
+      max-height: 74vh;
+      width: 100%;
+      aspect-ratio: 16 / 10;
+      border-radius: var(--radius-md);
+      overflow: hidden;
+      border: 1px solid rgba(255, 255, 255, 0.18);
+    }
+
+    .lightbox-media img {
+      width: 100%;
+      height: 100%;
+      object-fit: contain;
+      background-color: #071526;
+    }
+
+    .lightbox-bottom {
+      text-align: center;
+      max-width: 720px;
+      margin-inline: auto;
+    }
+
+    .lightbox-bottom h3 {
+      color: var(--white);
+      font-size: 1.1rem;
+      margin-bottom: 4px;
+    }
+
+    .lightbox-bottom p {
+      font-size: 0.92rem;
+      color: rgba(255, 255, 255, 0.80);
+    }
+
+    /* 11. Témoignages */
+    .testimonials-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 22px;
+    }
+
+    .testimonial-card {
+      background-color: var(--bg-light);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      padding: 26px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 18px;
+    }
+
+    .testimonial-quote {
+      font-size: 1rem;
+      color: var(--ink);
+    }
+
+    .testimonial-author strong {
+      display: block;
+      font-family: 'Poppins', sans-serif;
+      color: var(--navy);
+      font-size: 0.98rem;
+    }
+
+    .testimonial-author span {
+      font-size: 0.86rem;
+      color: var(--ink-muted);
+    }
+
+    /* 12. Inscriptions & FAQ */
+    .admissions-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 32px;
+      align-items: start;
+    }
+
+    .info-panel {
+      background-color: var(--white);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      padding: 26px;
+    }
+
+    .info-panel h3 {
+      font-size: 1.2rem;
+      margin-bottom: 14px;
+    }
+
+    .calendar-list,
+    .docs-list {
+      list-style: none;
+      padding: 0;
+      margin: 0;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    .calendar-list li {
+      padding-bottom: 12px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .calendar-list li:last-child {
+      padding-bottom: 0;
+      border-bottom: none;
+    }
+
+    .calendar-list strong {
+      display: block;
+      color: var(--navy);
+      font-size: 0.96rem;
+    }
+
+    .calendar-list span {
+      font-size: 0.9rem;
+      color: var(--ink-muted);
+    }
+
+    .docs-list li {
+      padding-left: 20px;
+      position: relative;
+      font-size: 0.94rem;
+      color: var(--ink);
+    }
+
+    .docs-list li::before {
+      content: "";
+      position: absolute;
+      left: 0;
+      top: 0.58em;
+      width: 8px;
+      height: 8px;
+      border-radius: 2px;
+      background-color: var(--navy);
+    }
+
+    .faq-list {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    .faq-item {
+      background-color: var(--white);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      overflow: hidden;
+    }
+
+    .faq-trigger {
+      width: 100%;
+      padding: 18px 20px;
+      border: none;
+      background-color: transparent;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      text-align: left;
+      font-family: 'Poppins', sans-serif;
+      font-size: 1rem;
+      font-weight: 600;
+      color: var(--navy);
+    }
+
+    .faq-icon {
+      flex-shrink: 0;
+      width: 24px;
+      height: 24px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.2rem;
+      color: #9C6F00;
+      transition: transform 200ms var(--ease-out);
+    }
+
+    .faq-item.is-open .faq-icon {
+      transform: rotate(45deg);
+    }
+
+    .faq-panel {
+      display: none;
+      padding: 0 20px 18px;
+      color: var(--ink-muted);
+      font-size: 0.95rem;
+    }
+
+    .faq-item.is-open .faq-panel {
+      display: block;
+    }
+
+    /* 13. Contact */
+    .contact-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 28px;
+    }
+
+    .contact-card {
+      background-color: var(--bg-light);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-lg);
+      padding: 28px;
+    }
+
+    .contact-details {
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+      margin-bottom: 24px;
+    }
+
+    .contact-detail-label {
+      display: block;
+      font-size: 0.84rem;
+      font-weight: 700;
+      color: #9C6F00;
+      margin-bottom: 2px;
+    }
+
+    .contact-detail-val {
+      font-weight: 600;
+      color: var(--navy);
+    }
+
+    .social-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+
+    .contact-form {
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+
+    .field label {
+      display: block;
+      font-size: 0.9rem;
+      font-weight: 700;
+      color: var(--navy);
+      margin-bottom: 6px;
+    }
+
+    .field input,
+    .field select,
+    .field textarea {
+      width: 100%;
+      min-height: 44px;
+      padding: 10px 12px;
+      border-radius: var(--radius-sm);
+      border: 1px solid var(--border-strong);
+      background-color: var(--white);
+      font-family: inherit;
+      font-size: 0.95rem;
+      color: var(--ink);
+    }
+
+    .form-feedback {
+      display: none;
+      padding: 12px 14px;
+      border-radius: var(--radius-sm);
+      background-color: #E8F7EE;
+      border: 1px solid #8CD1A7;
+      color: #135B31;
+      font-size: 0.92rem;
+      font-weight: 700;
+    }
+
+    .form-feedback.is-visible {
+      display: block;
+    }
+
+    /* Footer */
+    .site-footer {
+      background-color: var(--navy-deep);
+      color: rgba(255, 255, 255, 0.80);
+      padding-block: 36px;
+      border-top: 1px solid rgba(255, 255, 255, 0.12);
+      font-size: 0.9rem;
+    }
+
+    .footer-inner {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+    }
+
+    .footer-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 18px;
+    }
+
+    .footer-links a:hover {
+      color: var(--gold);
+    }
+
+    /* Bouton WhatsApp flottant en bas à droite */
+    .whatsapp-float {
+      position: fixed;
+      right: 18px;
+      bottom: 18px;
+      z-index: 120;
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      min-height: 48px;
+      padding: 10px 16px;
+      border-radius: 999px;
+      background-color: var(--whatsapp);
+      color: var(--white);
+      font-weight: 700;
+      font-size: 0.92rem;
+      box-shadow: 0 12px 28px rgba(15, 42, 74, 0.28);
+      transition: transform 180ms var(--ease-out), background-color 180ms var(--ease-out);
+    }
+
+    .whatsapp-float:hover {
+      background-color: var(--whatsapp-hover);
+      transform: translateY(-2px);
+    }
+
+    .whatsapp-float-text {
+      display: none;
+    }
+
+    /* Curseur personnalisé (ordinateur uniquement) */
+    .custom-cursor {
+      display: none;
+    }
+
+    @media (hover: hover) and (pointer: fine) {
+      .custom-cursor {
+        position: fixed;
+        top: 0;
+        left: 0;
+        width: 26px;
+        height: 26px;
+        border-radius: 50%;
+        border: 2px solid var(--gold);
+        background-color: rgba(244, 180, 0, 0.10);
+        pointer-events: none;
+        z-index: 9999;
+        transform: translate3d(-100px, -100px, 0);
+        transition: width 160ms var(--ease-out), height 160ms var(--ease-out), background-color 160ms ease, opacity 160ms ease;
+        opacity: 0;
+      }
+
+      .custom-cursor.is-active {
+        display: block;
+        opacity: 1;
+      }
+
+      .custom-cursor.is-hover {
+        width: 40px;
+        height: 40px;
+        background-color: rgba(244, 180, 0, 0.22);
+      }
+    }
+
+    /* Responsive Desktop */
+    @media (min-width: 720px) {
+      .stats-grid {
+        grid-template-columns: repeat(4, 1fr);
+      }
+
+      .team-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+
+      .gallery-grid {
+        grid-template-columns: repeat(3, 1fr);
+      }
+
+      .testimonials-grid {
+        grid-template-columns: repeat(3, 1fr);
+      }
+
+      .whatsapp-float-text {
+        display: inline;
+      }
+    }
+
+    @media (min-width: 960px) {
+      .section {
+        padding-block: 88px;
+      }
+
+      .primary-nav {
+        display: flex;
+      }
+
+      .header-cta {
+        display: inline-flex;
+      }
+
+      .menu-toggle,
+      .mobile-drawer {
+        display: none !important;
+      }
+
+      .hero-grid {
+        grid-template-columns: 1.12fr 0.88fr;
+        gap: 48px;
+      }
+
+      .hero-photo-frame {
+        display: block;
+      }
+
+      .levels-grid {
+        grid-template-columns: repeat(3, 1fr);
+      }
+
+      .simulator-wrap {
+        grid-template-columns: 1.1fr 0.9fr;
+        padding: 36px;
+      }
+
+      .team-grid {
+        grid-template-columns: repeat(4, 1fr);
+      }
+
+      .admissions-grid {
+        grid-template-columns: 0.92fr 1.08fr;
+      }
+
+      .contact-grid {
+        grid-template-columns: 0.95fr 1.05fr;
+      }
+
+      .tour-viewport {
+        height: 500px;
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      html {
+        scroll-behavior: auto;
+      }
+
+      *, *::before, *::after {
+        transition-duration: 0.01ms !important;
+        animation-duration: 0.01ms !important;
+      }
+
+      .custom-cursor {
+        display: none !important;
+      }
+
+      .js-reveal .timeline-item {
+        opacity: 1;
+        transform: none;
+      }
+    }
+  </style>
+</head>
+<body>
+  <!-- 1. Bandeau fin de démonstration -->
+  <div class="demo-banner" role="region" aria-label="Bandeau de démonstration">
+    <strong data-bind="nomEcole">DEMO ÉCOLE</strong> — Site de démonstration, exemple de ce que vos parents verraient
+  </div>
+
+  <!-- 2. En-tête minimal à 3 zones -->
+  <header class="site-header" id="site-header">
+    <div class="container header-inner">
+      <a href="#accueil" class="brand-wordmark" data-bind="nomEcole">DEMO ÉCOLE</a>
+
+      <nav class="primary-nav" aria-label="Navigation principale">
+        <a href="#niveaux">Niveaux</a>
+        <a href="#journee">Journée</a>
+        <a href="#visite-360">Visite 360°</a>
+        <a href="#simulateur">Tarifs</a>
+        <a href="#inscriptions">Inscriptions</a>
+      </nav>
+
+      <div class="header-actions">
+        <a href="#contact" class="btn btn--navy header-cta">Contact</a>
+        <button type="button" class="menu-toggle" id="menu-toggle" aria-expanded="false" aria-controls="mobile-drawer" aria-label="Ouvrir le menu">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true">
+            <line x1="4" y1="7" x2="20" y2="7"></line>
+            <line x1="4" y1="12" x2="20" y2="12"></line>
+            <line x1="4" y1="17" x2="20" y2="17"></line>
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <div class="mobile-drawer" id="mobile-drawer">
+      <nav aria-label="Navigation mobile">
+        <a href="#niveaux">Nos niveaux &amp; Tarifs</a>
+        <a href="#journee">Une journée à l'école</a>
+        <a href="#visite-360">Visite virtuelle 360°</a>
+        <a href="#simulateur">Simulateur de frais</a>
+        <a href="#equipe">Équipe pédagogique</a>
+        <a href="#inscriptions">Inscriptions &amp; FAQ</a>
+        <a href="#contact">Contact &amp; Adresse</a>
+      </nav>
+      <a href="#simulateur" class="btn btn--gold" style="width: 100%;">Estimer les frais en FCFA</a>
+    </div>
+  </header>
+
+  <main>
+    <!-- 3. Accueil plein écran -->
+    <section class="hero" id="accueil">
+      <div class="hero-media" id="hero-media">
+        <!-- REMPLACER PAR PHOTO DU CLIENT -->
+        <img data-img="hero" alt="Élèves souriants en uniforme bleu marine et jaune dans la cour ensoleillée de DEMO ÉCOLE à Porto-Novo" decoding="async" referrerpolicy="no-referrer">
+      </div>
+      <div class="hero-scrim" aria-hidden="true"></div>
+      <div class="hero-3d-layer" id="hero-3d-mount" aria-hidden="true"></div>
+
+      <div class="container hero-content">
+        <div class="hero-grid">
+          <div class="hero-text">
+            <p class="hero-meta">
+              <span data-bind="ville">Porto-Novo, Bénin</span>
+              <span aria-hidden="true">·</span>
+              <span>Maternelle, Primaire &amp; Collège</span>
+              <span aria-hidden="true">·</span>
+              <span>Bilingue Français-Anglais</span>
+            </p>
+            <h1 class="hero-title">
+              Offrez à votre enfant une <span>éducation bilingue</span> exigeante et sereine
+            </h1>
+            <p class="hero-desc">
+              Au cœur de Porto-Novo, notre complexe scolaire privé accompagne chaque élève de la maternelle au collège dans des classes lumineuses, avec un suivi attentif, une discipline bienveillante et l'ouverture sur le monde.
+            </p>
+            <div class="hero-cta-row">
+              <a class="btn btn--gold" data-whatsapp-cta href="#" target="_blank" rel="noopener noreferrer">
+                Inscrire mon enfant sur WhatsApp
+              </a>
+              <a class="btn btn--outline-white" href="#visite-360">
+                Visiter l'école en 360°
+              </a>
+            </div>
+            <div class="hero-trust">
+              <span>Encadrement sécurisé dès 07h30</span>
+              <span aria-hidden="true">·</span>
+              <span>Effectifs maîtrisés par classe</span>
+              <span aria-hidden="true">·</span>
+              <span>Communication régulière avec les parents</span>
+            </div>
+          </div>
+
+          <div class="hero-photo-frame media-box" data-media-box>
+            <!-- REMPLACER PAR PHOTO DU CLIENT -->
+            <img data-img="hero" alt="Cour lumineuse et élèves en uniforme de DEMO ÉCOLE à Porto-Novo" decoding="async" referrerpolicy="no-referrer">
+            <div class="media-fallback-label">
+              <strong>Campus DEMO ÉCOLE · Porto-Novo</strong>
+              <span>Image de présentation — ajoutez la photo de votre établissement</span>
+            </div>
+            <div class="hero-photo-caption">
+              Campus de Porto-Novo · Environnement sain, propre et encadré
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. Chiffres clés (compteurs animés) -->
+    <section class="stats-band" aria-label="Chiffres clés indicatifs">
+      <div class="container">
+        <div class="stats-grid">
+          <div class="stat-item">
+            <div class="stat-value tabular"><span data-counter="annees" data-suffix=" ans">15 ans</span></div>
+            <div class="stat-label">Années d'existence</div>
+            <div class="stat-sub">Ancrage éducatif à Porto-Novo</div>
+          </div>
+          <div class="stat-item">
+            <div class="stat-value tabular"><span data-counter="eleves" data-prefix="+ ">+ 640</span></div>
+            <div class="stat-label">Élèves accompagnés</div>
+            <div class="stat-sub">De la petite section à la 3e</div>
+          </div>
+          <div class="stat-item">
+            <div class="stat-value tabular"><span data-counter="reussite" data-suffix=" %">98 %</span></div>
+            <div class="stat-label">Taux indicatif de réussite</div>
+            <div class="stat-sub">Examens CEP &amp; BEPC (exemple)</div>
+          </div>
+          <div class="stat-item">
+            <div class="stat-value tabular"><span data-counter="enseignants">42</span></div>
+            <div class="stat-label">Enseignants qualifiés</div>
+            <div class="stat-sub">Équipe francophone et anglophone</div>
+          </div>
+        </div>
+        <p class="stats-note">
+          Valeurs d'exemple présentées à titre démonstratif — chaque statistique se met à jour en quelques secondes selon les données réelles de votre école.
+        </p>
+      </div>
+    </section>
+
+    <!-- 5. Nos niveaux (inclinaison 3D au survol) -->
+    <section class="section section--light" id="niveaux">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-kicker">Parcours scolaire complet</span>
+          <h2 class="section-title">Nos trois cycles d'enseignement bilingue</h2>
+          <p class="section-lead">
+            Une progression continue de la maternelle au collège, avec des frais transparents adaptés aux familles béninoises et une remise fraternelle dès le 2e enfant.
+          </p>
+        </div>
+
+        <div class="levels-grid">
+          <article class="level-card" data-tilt-card>
+            <div>
+              <div class="level-age">Petite, Moyenne &amp; Grande Section · 3 à 5 ans</div>
+              <h3 class="level-title">Maternelle</h3>
+              <div class="level-price tabular">
+                Dès <span data-fee="maternelle">150 000</span> FCFA <span>/ an (indicatif)</span>
+              </div>
+              <ul class="level-list">
+                <li>Éveil sensoriel, motricité et langage en français et anglais</li>
+                <li>Salles climatisées ou ventilées avec mobilier adapté aux tout-petits</li>
+                <li>Sieste encadrée et suivi attentif par deux adultes par classe</li>
+              </ul>
+            </div>
+            <button type="button" class="btn btn--outline-navy" data-select-level="maternelle">
+              Simuler pour la Maternelle
+            </button>
+          </article>
+
+          <article class="level-card" data-tilt-card>
+            <div>
+              <div class="level-age">Du CI au CM2 · Préparation sereine au CEP</div>
+              <h3 class="level-title">Primaire</h3>
+              <div class="level-price tabular">
+                Dès <span data-fee="primaire">180 000</span> FCFA <span>/ an (indicatif)</span>
+              </div>
+              <ul class="level-list">
+                <li>Maîtrise solide de la lecture, du calcul et de l'expression écrite</li>
+                <li>Immersion progressive en anglais oral dès le cours préparatoire</li>
+                <li>Étude dirigée et devoirs accompagnés avant le retour à la maison</li>
+              </ul>
+            </div>
+            <button type="button" class="btn btn--gold" data-select-level="primaire">
+              Simuler pour le Primaire
+            </button>
+          </article>
+
+          <article class="level-card" data-tilt-card>
+            <div>
+              <div class="level-age">De la 6e à la 3e · Préparation au BEPC</div>
+              <h3 class="level-title">Collège</h3>
+              <div class="level-price tabular">
+                Dès <span data-fee="college">220 000</span> FCFA <span>/ an (indicatif)</span>
+              </div>
+              <ul class="level-list">
+                <li>Travaux pratiques en laboratoire de sciences et initiation informatique</li>
+                <li>Méthodologie rigoureuse, devoirs surveillés et examens blancs</li>
+                <li>Clubs de débat bilingue, mathématiques et éducation civique</li>
+              </ul>
+            </div>
+            <button type="button" class="btn btn--outline-navy" data-select-level="college">
+              Simuler pour le Collège
+            </button>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. Une journée à l'école (frise chronologique) -->
+    <section class="section" id="journee">
+      <div class="container">
+        <div class="section-head section-head--center">
+          <span class="section-kicker">Organisation quotidienne</span>
+          <h2 class="section-title">Une journée type à DEMO ÉCOLE</h2>
+          <p class="section-lead">
+            Des horaires clairs et rassurants pour les parents qui travaillent, avec un accueil dès 07h30 et une surveillance continue jusqu'à la sortie.
+          </p>
+        </div>
+
+        <div class="timeline" id="school-timeline">
+          <div class="timeline-item">
+            <div class="timeline-time tabular">07h30</div>
+            <div class="timeline-card">
+              <h3>Accueil sécurisé au portail &amp; mot du matin</h3>
+              <p>Vérification des entrées par la vie scolaire, salutation bilingue dans la cour et installation calme en classe avant le début des cours.</p>
+            </div>
+          </div>
+
+          <div class="timeline-item">
+            <div class="timeline-time tabular">08h00</div>
+            <div class="timeline-card">
+              <h3>Apprentissages fondamentaux (Français, Maths &amp; Anglais)</h3>
+              <p>Séances dynamiques le matin, au moment où la concentration des élèves est maximale, avec exercices pratiques au tableau et en petits groupes.</p>
+            </div>
+          </div>
+
+          <div class="timeline-item">
+            <div class="timeline-time tabular">10h15</div>
+            <div class="timeline-card">
+              <h3>Récréation encadrée &amp; pause goûter</h3>
+              <p>Détente dans la cour ombragée sous la surveillance constante des enseignants et des surveillants, avec points d'eau potable accessibles.</p>
+            </div>
+          </div>
+
+          <div class="timeline-item">
+            <div class="timeline-time tabular">12h30</div>
+            <div class="timeline-card">
+              <h3>Déjeuner à la cantine ou panier repas &amp; temps calme</h3>
+              <p>Repas équilibrés préparés sur place dans le respect des normes d'hygiène, suivis d'un temps calme en bibliothèque ou salle de repos pour la maternelle.</p>
+            </div>
+          </div>
+
+          <div class="timeline-item">
+            <div class="timeline-time tabular">14h30</div>
+            <div class="timeline-card">
+              <h3>Sciences, ateliers créatifs &amp; pratique de l'anglais</h3>
+              <p>Expériences au laboratoire, lecture accompagnée, travaux manuels et jeux de rôle en anglais pour prendre confiance à l'oral.</p>
+            </div>
+          </div>
+
+          <div class="timeline-item">
+            <div class="timeline-time tabular">16h30</div>
+            <div class="timeline-card">
+              <h3>Sortie encadrée, étude du soir &amp; clubs</h3>
+              <p>Remise sécurisée des élèves aux parents ou aux chauffeurs agréés sur présentation du badge famille. Étude surveillée possible jusqu'à 17h30.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. Visite virtuelle 360° du campus -->
+    <section class="section section--navy" id="visite-360">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-kicker">Immersion interactive sur le campus</span>
+          <h2 class="section-title">Visitez l'école en 360° depuis votre téléphone</h2>
+          <p class="section-lead">
+            Glissez au doigt ou à la souris pour explorer la salle de classe bilingue, la cour de récréation et la bibliothèque. Touchez les repères pour changer de lieu.
+          </p>
+        </div>
+
+        <div class="tour-shell">
+          <div class="tour-toolbar">
+            <div class="tour-tabs" role="tablist" aria-label="Points de vue de la visite 360°">
+              <button type="button" class="tour-tab is-active" data-tour-scene="classe" role="tab" aria-selected="true">1. Classe bilingue</button>
+              <button type="button" class="tour-tab" data-tour-scene="cour" role="tab" aria-selected="false">2. Cour de récréation</button>
+              <button type="button" class="tour-tab" data-tour-scene="bibliotheque" role="tab" aria-selected="false">3. Bibliothèque</button>
+            </div>
+            <span class="tour-hint">Glisser pour pivoter à 360°</span>
+          </div>
+
+          <div class="tour-viewport" id="tour-viewport" aria-label="Visionneuse panoramique 360 degrés du campus">
+            <div class="tour-canvas-mount" id="tour-canvas-mount"></div>
+            <!-- 3 points cliquables projetés dans la scène -->
+            <button type="button" class="tour-hotspot is-active" id="hotspot-classe" data-tour-scene="classe">Classe bilingue</button>
+            <button type="button" class="tour-hotspot" id="hotspot-cour" data-tour-scene="cour">Cour de récréation</button>
+            <button type="button" class="tour-hotspot" id="hotspot-bibliotheque" data-tour-scene="bibliotheque">Bibliothèque</button>
+          </div>
+
+          <div class="tour-info-bar">
+            <div>
+              <strong id="tour-scene-title">Salle de classe bilingue</strong>
+              <p id="tour-scene-desc">Grandes fenêtres ventilées, mobilier en bois soigné, tableau double affichage français-anglais et effectifs limités.</p>
+            </div>
+            <a class="btn btn--gold" href="#contact">Planifier une vraie visite sur place</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 8. Simulateur de frais de scolarité -->
+    <section class="section section--light" id="simulateur">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-kicker">Transparence financière</span>
+          <h2 class="section-title">Simulateur de frais de scolarité en FCFA</h2>
+          <p class="section-lead">
+            Estimez votre budget annuel en quelques secondes. Une remise familiale de 10 % s'applique automatiquement dès le 2e enfant inscrit.
+          </p>
+        </div>
+
+        <div class="simulator-wrap">
+          <div>
+            <div class="sim-group">
+              <span class="sim-label">1. Choisissez le niveau d'inscription</span>
+              <div class="sim-options" role="radiogroup" aria-label="Niveau scolaire">
+                <button type="button" class="sim-btn" data-sim-level="maternelle">Maternelle</button>
+                <button type="button" class="sim-btn is-selected" data-sim-level="primaire">Primaire</button>
+                <button type="button" class="sim-btn" data-sim-level="college">Collège</button>
+              </div>
+            </div>
+
+            <div class="sim-group">
+              <span class="sim-label">2. Nombre d'enfants inscrits</span>
+              <div class="sim-stepper">
+                <button type="button" class="sim-step-btn" id="sim-minus" aria-label="Diminuer le nombre d'enfants">−</button>
+                <span class="sim-count tabular" id="sim-children-label">1 enfant</span>
+                <button type="button" class="sim-step-btn" id="sim-plus" aria-label="Augmenter le nombre d'enfants">+</button>
+              </div>
+            </div>
+
+            <p style="font-size: 0.9rem; color: var(--ink-muted);">
+              Tarifs indicatifs annuels de démonstration. Les frais exacts de votre établissement (scolarité, tenue, cantine ou transport) sont paramétrables dans le fichier de configuration.
+            </p>
+          </div>
+
+          <div class="sim-result">
+            <div>
+              <div class="sim-result-kicker">Estimation annuelle indicative</div>
+              <div class="sim-total tabular" id="sim-total">180 000 FCFA</div>
+            </div>
+
+            <div class="sim-breakdown tabular">
+              <div class="sim-row">
+                <span>Tarif de base (<span id="sim-level-name">Primaire</span>)</span>
+                <strong id="sim-unit-price">180 000 FCFA / an</strong>
+              </div>
+              <div class="sim-row">
+                <span>Nombre d'enfants</span>
+                <strong id="sim-count-summary">1</strong>
+              </div>
+              <div class="sim-row sim-discount-row">
+                <span>Remise fratrie (10 % dès le 2e enfant)</span>
+                <strong id="sim-discount">0 FCFA</strong>
+              </div>
+              <div class="sim-row">
+                <span>Soit 3 tranches indicatives de</span>
+                <strong id="sim-tranche">60 000 FCFA</strong>
+              </div>
+            </div>
+
+            <a href="#" id="sim-whatsapp-btn" class="btn btn--gold" target="_blank" rel="noopener noreferrer">
+              Envoyer ce résultat sur WhatsApp
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 9. Équipe pédagogique -->
+    <section class="section" id="equipe">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-kicker">Visages de confiance</span>
+          <h2 class="section-title">Une équipe pédagogique présente et à l'écoute</h2>
+          <p class="section-lead">
+            Des professionnels béninois expérimentés qui connaissent chaque élève par son prénom et travaillent main dans la main avec les familles.
+          </p>
+        </div>
+
+        <div class="team-grid">
+          <article class="team-card">
+            <div class="team-photo media-box" data-media-box>
+              <!-- REMPLACER PAR PHOTO DU CLIENT -->
+              <img data-img="equipe" alt="M. Codjo Agossou, Directeur pédagogique de DEMO ÉCOLE à Porto-Novo" loading="lazy" referrerpolicy="no-referrer">
+              <div class="media-fallback-label">
+                <svg width="46" height="46" viewBox="0 0 48 48" fill="none" aria-hidden="true">
+                  <circle cx="24" cy="24" r="22" stroke="#F4B400" stroke-width="2" fill="rgba(255,255,255,0.08)"/>
+                  <circle cx="24" cy="18" r="6" fill="#F4B400"/>
+                  <path d="M13 36c2-6 6.5-9 11-9s9 3 11 9" stroke="#F4B400" stroke-width="2.5" stroke-linecap="round"/>
+                </svg>
+                <strong>M. Codjo Agossou</strong>
+                <span>Directeur · Portrait client</span>
+              </div>
+            </div>
+            <div class="team-body">
+              <div class="team-role">Directeur d'établissement</div>
+              <h3 class="team-name">M. Codjo Agossou</h3>
+              <p class="team-bio">18 ans d'expérience dans la direction d'écoles bilingues au Bénin. Garantit la rigueur académique et le dialogue constant avec les parents.</p>
+            </div>
+          </article>
+
+          <article class="team-card">
+            <div class="team-photo media-box media-box--warm" data-media-box>
+              <!-- REMPLACER PAR PHOTO DU CLIENT -->
+              <img data-img="equipe" alt="Mme Sèna Houngbédji, Enseignante titulaire au Primaire bilingue" loading="lazy" referrerpolicy="no-referrer">
+              <div class="media-fallback-label">
+                <svg width="46" height="46" viewBox="0 0 48 48" fill="none" aria-hidden="true">
+                  <circle cx="24" cy="24" r="22" stroke="#F4B400" stroke-width="2" fill="rgba(255,255,255,0.08)"/>
+                  <circle cx="24" cy="18" r="6" fill="#F4B400"/>
+                  <path d="M13 36c2-6 6.5-9 11-9s9 3 11 9" stroke="#F4B400" stroke-width="2.5" stroke-linecap="round"/>
+                </svg>
+                <strong>Mme Sèna Houngbédji</strong>
+                <span>Enseignante · Portrait client</span>
+              </div>
+            </div>
+            <div class="team-body">
+              <div class="team-role">Enseignante titulaire</div>
+              <h3 class="team-name">Mme Sèna Houngbédji</h3>
+              <p class="team-bio">Spécialiste de la lecture et des mathématiques en cycle primaire. Accompagne chaque enfant avec patience et méthode.</p>
+            </div>
+          </article>
+
+          <article class="team-card">
+            <div class="team-photo media-box" data-media-box>
+              <!-- REMPLACER PAR PHOTO DU CLIENT -->
+              <img data-img="equipe" alt="M. Kévin Dossou, Surveillant général de la vie scolaire" loading="lazy" referrerpolicy="no-referrer">
+              <div class="media-fallback-label">
+                <svg width="46" height="46" viewBox="0 0 48 48" fill="none" aria-hidden="true">
+                  <circle cx="24" cy="24" r="22" stroke="#F4B400" stroke-width="2" fill="rgba(255,255,255,0.08)"/>
+                  <circle cx="24" cy="18" r="6" fill="#F4B400"/>
+                  <path d="M13 36c2-6 6.5-9 11-9s9 3 11 9" stroke="#F4B400" stroke-width="2.5" stroke-linecap="round"/>
+                </svg>
+                <strong>M. Kévin Dossou</strong>
+                <span>Surveillant · Portrait client</span>
+              </div>
+            </div>
+            <div class="team-body">
+              <div class="team-role">Surveillant général</div>
+              <h3 class="team-name">M. Kévin Dossou</h3>
+              <p class="team-bio">Veille à la sécurité aux abords du portail, à la ponctualité, à la bonne tenue et au climat respectueux dans la cour.</p>
+            </div>
+          </article>
+
+          <article class="team-card">
+            <div class="team-photo media-box media-box--warm" data-media-box>
+              <!-- REMPLACER PAR PHOTO DU CLIENT -->
+              <img data-img="equipe" alt="Mlle Fifamè Tossou, Animatrice culturelle et éveil maternelle" loading="lazy" referrerpolicy="no-referrer">
+              <div class="media-fallback-label">
+                <svg width="46" height="46" viewBox="0 0 48 48" fill="none" aria-hidden="true">
+                  <circle cx="24" cy="24" r="22" stroke="#F4B400" stroke-width="2" fill="rgba(255,255,255,0.08)"/>
+                  <circle cx="24" cy="18" r="6" fill="#F4B400"/>
+                  <path d="M13 36c2-6 6.5-9 11-9s9 3 11 9" stroke="#F4B400" stroke-width="2.5" stroke-linecap="round"/>
+                </svg>
+                <strong>Mlle Fifamè Tossou</strong>
+                <span>Animatrice · Portrait client</span>
+              </div>
+            </div>
+            <div class="team-body">
+              <div class="team-role">Animatrice pédagogique &amp; culturelle</div>
+              <h3 class="team-name">Mlle Fifamè Tossou</h3>
+              <p class="team-bio">Anime les ateliers de lecture, les clubs d'anglais ludique, la fête de fin d'année et l'éveil artistique des plus jeunes.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 10. Galerie des activités et événements -->
+    <section class="section section--light" id="galerie">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-kicker">Vie scolaire dynamique</span>
+          <h2 class="section-title">Nos espaces et moments forts de l'année</h2>
+          <p class="section-lead">
+            Touchez une photo pour l'ouvrir en plein écran. Sur ordinateur, utilisez les flèches du clavier pour parcourir la galerie.
+          </p>
+        </div>
+
+        <div class="gallery-grid" id="gallery-grid">
+          <button type="button" class="gallery-card media-box" data-gallery-index="0" data-media-box>
+            <!-- REMPLACER PAR PHOTO DU CLIENT -->
+            <img data-img="evenement" alt="Fête de fin d'année et exposition scientifique avec élèves et parents à Porto-Novo" loading="lazy" referrerpolicy="no-referrer">
+            <div class="media-fallback-label"><strong>Fête de fin d'année</strong><span>Photo événement client</span></div>
+            <div class="gallery-caption">
+              <strong>Fête de fin d'année &amp; projets</strong>
+              <span>Présentation des travaux d'élèves devant les parents</span>
+            </div>
+          </button>
+
+          <button type="button" class="gallery-card media-box" data-gallery-index="1" data-media-box>
+            <!-- REMPLACER PAR PHOTO DU CLIENT -->
+            <img data-img="classe" alt="Élèves béninois en uniforme levant la main dans une classe bilingue lumineuse" loading="lazy" referrerpolicy="no-referrer">
+            <div class="media-fallback-label"><strong>Classe bilingue</strong><span>Photo classe client</span></div>
+            <div class="gallery-caption">
+              <strong>Classes bilingues lumineuses</strong>
+              <span>Participation active en français et en anglais</span>
+            </div>
+          </button>
+
+          <button type="button" class="gallery-card media-box" data-gallery-index="2" data-media-box>
+            <!-- REMPLACER PAR PHOTO DU CLIENT -->
+            <img data-img="cour" alt="Élèves souriants marchant dans la cour ombragée pendant les activités sportives et récréatives" loading="lazy" referrerpolicy="no-referrer">
+            <div class="media-fallback-label"><strong>Cour &amp; Sport</strong><span>Photo cour client</span></div>
+            <div class="gallery-caption">
+              <strong>Cour arborée &amp; éducation sportive</strong>
+              <span>Espaces propres, ombragés et entièrement clôturés</span>
+            </div>
+          </button>
+
+          <button type="button" class="gallery-card media-box" data-gallery-index="3" data-media-box>
+            <!-- REMPLACER PAR PHOTO DU CLIENT -->
+            <img data-img="labo" alt="Collégiens effectuant une manipulation scientifique au microscope sous l'œil de leur professeure" loading="lazy" referrerpolicy="no-referrer">
+            <div class="media-fallback-label"><strong>Laboratoire de sciences</strong><span>Photo labo client</span></div>
+            <div class="gallery-caption">
+              <strong>Laboratoire de sciences</strong>
+              <span>Expériences pratiques encadrées dès le collège</span>
+            </div>
+          </button>
+
+          <button type="button" class="gallery-card media-box" data-gallery-index="4" data-media-box>
+            <!-- REMPLACER PAR PHOTO DU CLIENT -->
+            <img data-img="bibliotheque" alt="Élèves lisant ensemble à la bibliothèque scolaire lumineuse" loading="lazy" referrerpolicy="no-referrer">
+            <div class="media-fallback-label"><strong>Bibliothèque scolaire</strong><span>Photo bibliothèque client</span></div>
+            <div class="gallery-caption">
+              <strong>Bibliothèque francophone &amp; anglophone</strong>
+              <span>Goût de la lecture et calme pour réviser</span>
+            </div>
+          </button>
+
+          <button type="button" class="gallery-card media-box" data-gallery-index="5" data-media-box>
+            <!-- REMPLACER PAR PHOTO DU CLIENT -->
+            <img data-img="hero" alt="Camarades de classe souriants en uniforme bleu marine et jaune devant le bâtiment principal" loading="lazy" referrerpolicy="no-referrer">
+            <div class="media-fallback-label"><strong>Esprit d'école</strong><span>Photo campus client</span></div>
+            <div class="gallery-caption">
+              <strong>Accueil &amp; esprit d'établissement</strong>
+              <span>Fierté de l'uniforme et cohésion entre élèves</span>
+            </div>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- 11. 3 témoignages de parents -->
+    <section class="section" id="temoignages">
+      <div class="container">
+        <div class="section-head section-head--center">
+          <span class="section-kicker">Paroles de familles</span>
+          <h2 class="section-title">Ce que les parents apprécient au quotidien</h2>
+          <p class="section-lead">
+            Témoignages types illustrant les retours concrets que recherchent les familles au moment de choisir une école.
+          </p>
+        </div>
+
+        <div class="testimonials-grid">
+          <article class="testimonial-card">
+            <p class="testimonial-quote">
+              « Depuis son entrée au CE1, notre fille ose enfin s'exprimer en anglais à la maison. Les cahiers sont vérifiés chaque semaine et l'accueil dès 07h30 nous soulage énormément avant d'aller travailler. »
+            </p>
+            <div class="testimonial-author">
+              <strong>Mme Adjoua Kpoviessi</strong>
+              <span>Maman d'une élève de CE2 · Porto-Novo</span>
+            </div>
+          </article>
+
+          <article class="testimonial-card">
+            <p class="testimonial-quote">
+              « Ce qui nous a rassurés lors de la visite, c'est la propreté des locaux, le calme dans les couloirs et la présence réelle du surveillant général au portail à l'heure de la sortie. »
+            </p>
+            <div class="testimonial-author">
+              <strong>M. Rodrigue Zinsou</strong>
+              <span>Papa de deux enfants (Maternelle &amp; CM1)</span>
+            </div>
+          </article>
+
+          <article class="testimonial-card">
+            <p class="testimonial-quote">
+              « Au collège, le suivi des notes et les travaux pratiques en laboratoire ont donné confiance à mon fils pour aborder sa classe de 3e sereinement. On sent une vraie proximité avec l'équipe. »
+            </p>
+            <div class="testimonial-author">
+              <strong>Mme Nadia Chabi-Boni</strong>
+              <span>Maman d'un élève de 3e · Ouando</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 12. Inscriptions : calendrier, pièces à fournir & FAQ -->
+    <section class="section section--light" id="inscriptions">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-kicker">Rentrée scolaire</span>
+          <h2 class="section-title">Inscriptions, pièces à fournir &amp; questions fréquentes</h2>
+          <p class="section-lead">
+            Toutes les informations pratiques réunies au même endroit pour éviter les allers-retours inutiles au secrétariat.
+          </p>
+        </div>
+
+        <div class="admissions-grid">
+          <div style="display: flex; flex-direction: column; gap: 22px;">
+            <div class="info-panel">
+              <h3>Calendrier indicatif de rentrée</h3>
+              <ul class="calendar-list">
+                <li>
+                  <strong>Juin – Août · Pré-inscriptions &amp; visites guidées</strong>
+                  <span>Dépôt des dossiers au secrétariat ou prise de rendez-vous rapide via WhatsApp.</span>
+                </li>
+                <li>
+                  <strong>Fin août – Début septembre · Évaluations de niveau</strong>
+                  <span>Court bilan d'orientation (français, maths, anglais) pour placer chaque nouvel élève dans les meilleures conditions.</span>
+                </li>
+                <li>
+                  <strong>Mi-septembre · Rentrée officielle des classes</strong>
+                  <span>Accueil des familles, remise de l'uniforme et distribution des emplois du temps.</span>
+                </li>
+              </ul>
+            </div>
+
+            <div class="info-panel">
+              <h3>Pièces à fournir au dossier</h3>
+              <ul class="docs-list">
+                <li>Extrait d'acte de naissance sécurisé de l'enfant</li>
+                <li>Dernier bulletin scolaire ou relevé de notes (pour Primaire &amp; Collège)</li>
+                <li>2 photos d'identité récentes sur fond clair</li>
+                <li>Carnet de vaccination à jour (pour la Maternelle)</li>
+                <li>Fiche de renseignements et contact d'urgence des parents</li>
+              </ul>
+            </div>
+          </div>
+
+          <div>
+            <div class="faq-list" id="faq-list">
+              <div class="faq-item is-open">
+                <button type="button" class="faq-trigger" aria-expanded="true">
+                  <span>Quels sont les horaires de classe et d'accueil ?</span>
+                  <span class="faq-icon" aria-hidden="true">+</span>
+                </button>
+                <div class="faq-panel">
+                  Le portail ouvre dès 07h30 pour un accueil encadré. Les cours se déroulent de 08h00 à 12h30 puis de 14h30 à 16h30 (le mercredi après-midi est dédié aux clubs ou au repos selon le cycle). Une étude surveillée est assurée jusqu'à 17h30.
+                </div>
+              </div>
+
+              <div class="faq-item">
+                <button type="button" class="faq-trigger" aria-expanded="false">
+                  <span>Comment fonctionne l'uniforme de l'école ?</span>
+                  <span class="faq-icon" aria-hidden="true">+</span>
+                </button>
+                <div class="faq-panel">
+                  Tous les élèves portent l'uniforme bleu marine et jaune soleil de l'établissement (polo brodé et jupe ou pantalon bleu marine), disponible au secrétariat dès validation de l'inscription, ainsi qu'une tenue de sport dédiée.
+                </div>
+              </div>
+
+              <div class="faq-item">
+                <button type="button" class="faq-trigger" aria-expanded="false">
+                  <span>Proposez-vous un service de cantine scolaire ?</span>
+                  <span class="faq-icon" aria-hidden="true">+</span>
+                </button>
+                <div class="faq-panel">
+                  Oui, un service de cantine facultatif propose chaque midi des plats chauds et équilibrés, préparés dans le respect strict des règles d'hygiène. Les enfants peuvent aussi apporter leur panier repas réchauffé sur place.
+                </div>
+              </div>
+
+              <div class="faq-item">
+                <button type="button" class="faq-trigger" aria-expanded="false">
+                  <span>Un transport scolaire dessert-il les quartiers de Porto-Novo ?</span>
+                  <span class="faq-icon" aria-hidden="true">+</span>
+                </button>
+                <div class="faq-panel">
+                  Oui, des navettes scolaires sécurisées (avec accompagnateur à bord) desservent les principaux axes de Porto-Novo et ses environs (Ouando, Djassin, Tokpota, Kandévié). Les circuits exacts sont confirmés au secrétariat.
+                </div>
+              </div>
+
+              <div class="faq-item">
+                <button type="button" class="faq-trigger" aria-expanded="false">
+                  <span>Comment inscrire mon enfant en ligne ou sur place ?</span>
+                  <span class="faq-icon" aria-hidden="true">+</span>
+                </button>
+                <div class="faq-panel">
+                  Cliquez sur le bouton WhatsApp pour recevoir immédiatement la fiche de pré-inscription et convenir d'un créneau de visite avec la direction, ou passez directement au secrétariat aux heures d'ouverture.
+                </div>
+              </div>
+
+              <div class="faq-item">
+                <button type="button" class="faq-trigger" aria-expanded="false">
+                  <span>Quels documents faut-il préparer le jour du dépôt ?</span>
+                  <span class="faq-icon" aria-hidden="true">+</span>
+                </button>
+                <div class="faq-panel">
+                  Il suffit d'apporter la copie de l'acte de naissance, les 2 photos d'identité, le carnet de santé pour la maternelle et les derniers bulletins scolaires si votre enfant vient d'un autre établissement.
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 13. Contact -->
+    <section class="section" id="contact">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-kicker">Nous rencontrer</span>
+          <h2 class="section-title">Contact, horaires &amp; localisation à Porto-Novo</h2>
+          <p class="section-lead">
+            Une question sur une place disponible ou les frais de scolarité ? Notre secrétariat vous répond rapidement par téléphone, WhatsApp ou sur rendez-vous.
+          </p>
+        </div>
+
+        <div class="contact-grid">
+          <div class="contact-card">
+            <div class="contact-details">
+              <div>
+                <span class="contact-detail-label">Adresse du campus</span>
+                <span class="contact-detail-val" data-bind="adresseComplete">Quartier Ouando, Avenue du Cinquantenaire, Porto-Novo, Bénin</span>
+              </div>
+              <div>
+                <span class="contact-detail-label">Horaires du secrétariat</span>
+                <span class="contact-detail-val" data-bind="horairesSecretariat">Lundi au Vendredi : 07h30 – 17h30 · Samedi : 08h30 – 12h30</span>
+              </div>
+              <div>
+                <span class="contact-detail-label">Téléphone &amp; WhatsApp</span>
+                <span class="contact-detail-val tabular" data-bind="telephone">+229 01 00 00 00 00</span>
+              </div>
+            </div>
+
+            <div class="social-row">
+              <a class="btn btn--navy" data-maps-link href="#" target="_blank" rel="noopener noreferrer">Ouvrir dans Google Maps</a>
+              <a class="btn btn--whatsapp" data-whatsapp-cta href="#" target="_blank" rel="noopener noreferrer">Écrire sur WhatsApp</a>
+              <a class="btn btn--outline-navy" data-social="facebook" href="#" target="_blank" rel="noopener noreferrer">Facebook</a>
+              <a class="btn btn--outline-navy" data-social="instagram" href="#" target="_blank" rel="noopener noreferrer">Instagram</a>
+            </div>
+          </div>
+
+          <div class="contact-card">
+            <h3 style="font-size: 1.25rem; margin-bottom: 14px;">Demander un rappel ou une visite</h3>
+            <form class="contact-form" id="contact-form" novalidate>
+              <div class="field">
+                <label for="parent-name">Nom et prénom du parent</label>
+                <input type="text" id="parent-name" name="parentName" placeholder="Ex. Mme Houénou Clarisse" required>
+              </div>
+              <div class="field">
+                <label for="parent-phone">Numéro WhatsApp ou téléphone</label>
+                <input type="tel" id="parent-phone" name="parentPhone" placeholder="Ex. +229 01 97 00 00 00" required>
+              </div>
+              <div class="field">
+                <label for="child-level">Cycle souhaité</label>
+                <select id="child-level" name="childLevel">
+                  <option value="Maternelle">Maternelle</option>
+                  <option value="Primaire" selected>Primaire</option>
+                  <option value="Collège">Collège</option>
+                </select>
+              </div>
+              <div class="field">
+                <label for="parent-msg">Votre message (facultatif)</label>
+                <textarea id="parent-msg" name="parentMsg" rows="3" placeholder="Ex. Je souhaite visiter la classe de CE1 cette semaine."></textarea>
+              </div>
+              <button type="submit" class="btn btn--gold">Envoyer ma demande sur WhatsApp</button>
+              <div class="form-feedback" id="form-feedback" role="status"></div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <strong style="color: var(--white);" data-bind="nomEcole">DEMO ÉCOLE</strong>
+        <span aria-hidden="true"> · </span>
+        <span data-bind="ville">Porto-Novo, Bénin</span>
+        <span aria-hidden="true"> · </span>
+        <span>Modèle de démonstration pour établissements scolaires</span>
+      </div>
+      <div class="footer-links">
+        <a href="#niveaux">Niveaux</a>
+        <a href="#visite-360">Visite 360°</a>
+        <a href="#simulateur">Tarifs</a>
+        <a href="#inscriptions">Inscriptions</a>
+        <a href="#contact">Contact</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Lightbox plein écran -->
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-labelledby="lightbox-title">
+    <div class="lightbox-top">
+      <span class="lightbox-counter tabular" id="lightbox-counter">1 / 6</span>
+      <button type="button" class="lightbox-close" id="lightbox-close" aria-label="Fermer la galerie">Fermer (Échap)</button>
+    </div>
+    <div class="lightbox-stage">
+      <button type="button" class="lightbox-nav" id="lightbox-prev" aria-label="Photo précédente">←</button>
+      <div class="lightbox-media media-box" id="lightbox-media-box">
+        <img id="lightbox-img" src="" alt="" referrerpolicy="no-referrer">
+        <div class="media-fallback-label">
+          <strong id="lightbox-fallback-title">Photo de l'établissement</strong>
+          <span>Remplacez les chemins dans l'objet IMAGES pour afficher vos propres photos</span>
+        </div>
+      </div>
+      <button type="button" class="lightbox-nav" id="lightbox-next" aria-label="Photo suivante">→</button>
+    </div>
+    <div class="lightbox-bottom">
+      <h3 id="lightbox-title">Titre</h3>
+      <p id="lightbox-desc">Description</p>
+    </div>
+  </div>
+
+  <!-- Bouton WhatsApp flottant en bas à droite -->
+  <a class="whatsapp-float" id="whatsapp-float" data-whatsapp-cta href="#" target="_blank" rel="noopener noreferrer" aria-label="Contacter l'école sur WhatsApp">
+    <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+      <path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91C21.95 6.45 17.5 2 12.04 2zm5.79 14.01c-.24.68-1.41 1.3-1.95 1.38-.5.08-1.13.11-1.82-.11-.42-.13-.96-.31-1.65-.61-2.9-1.25-4.79-4.18-4.93-4.37-.14-.19-1.18-1.57-1.18-3 0-1.42.75-2.12 1.01-2.41.27-.29.58-.36.77-.36.19 0 .39 0 .56.01.18.01.42-.07.66.5.24.58.82 2 .9 2.14.07.15.12.32.02.51-.1.19-.15.32-.29.49-.15.17-.31.38-.44.51-.15.14-.3.3-.13.59.17.29.76 1.26 1.64 2.04 1.13 1.01 2.08 1.32 2.37 1.47.29.15.46.12.63-.07.17-.2.73-.85.92-1.14.19-.29.39-.24.65-.15.27.1 1.7.8 1.99.95.29.15.48.22.55.34.07.12.07.7-.17 1.38z"/>
+    </svg>
+    <span class="whatsapp-float-text">Inscrire mon enfant</span>
+  </a>
+
+  <!-- Curseur personnalisé ordinateur uniquement -->
+  <div class="custom-cursor" id="custom-cursor" aria-hidden="true"></div>
+
+  <!-- Three.js (unique dépendance externe, chargée en différé pour afficher les textes d'abord) -->
+  <script defer src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+
+  <script>
+    /* =====================================================================
+       CONFIGURATION UNIQUE DE L'ÉTABLISSEMENT (MODIFIER ICI POUR UN CLIENT)
+       ===================================================================== */
+    const CONFIG = {
+      nomEcole: "DEMO ÉCOLE",
+      ville: "Porto-Novo, Bénin",
+      adresseComplete: "Quartier Ouando, Avenue du Cinquantenaire, Porto-Novo, Bénin",
+      whatsappNumero: "22900000000",
+      whatsappMessageAccueil: "Bonjour, je souhaite inscrire mon enfant",
+      telephone: "+229 01 00 00 00 00",
+      horairesSecretariat: "Lundi au Vendredi : 07h30 – 17h30 · Samedi : 08h30 – 12h30",
+      mapsUrl: "https://maps.google.com/?q=Porto-Novo+Benin",
+      reseaux: {
+        facebook: "https://facebook.com",
+        instagram: "https://instagram.com"
+      },
+      frais: {
+        maternelle: 150000,
+        primaire: 180000,
+        college: 220000
+      },
+      remiseFratrie: 0.10, // 10 % dès le 2e enfant
+      statistiques: {
+        annees: 15,
+        eleves: 640,
+        reussite: 98,
+        enseignants: 42
+      }
+    };
+
+    /* =====================================================================
+       CHEMINS DES 8 IMAGES — REMPLACER PAR LES PHOTOS DU CLIENT
+       ===================================================================== */
+    const IMAGES = {
+      hero: "/src/assets/images/hero_ecole_benin_1796899806488.jpg",        // REMPLACER PAR PHOTO DU CLIENT (ex: "images/hero.jpg")
+      classe: "/src/assets/images/classe_bilingue_benin_1796899805245.jpg",  // REMPLACER PAR PHOTO DU CLIENT (ex: "images/classe.jpg")
+      cour: "/src/assets/images/cour_recreation_benin_1796899804564.jpg",    // REMPLACER PAR PHOTO DU CLIENT (ex: "images/cour.jpg")
+      labo: "/src/assets/images/labo_sciences_benin_1796899804471.jpg",      // REMPLACER PAR PHOTO DU CLIENT (ex: "images/labo.jpg")
+      bibliotheque: "/src/assets/images/bibliotheque_ecole_benin_1796899805644.jpg", // REMPLACER PAR PHOTO DU CLIENT (ex: "images/bibliotheque.jpg")
+      equipe: "images/equipe.jpg",                                           // REMPLACER PAR PHOTO DU CLIENT (ex: "images/equipe.jpg")
+      evenement: "/src/assets/images/evenement_scolaire_benin_1796899805662.jpg", // REMPLACER PAR PHOTO DU CLIENT (ex: "images/evenement.jpg")
+      panorama: "images/panorama.jpg"                                        // REMPLACER PAR PHOTO DU CLIENT (ex: "images/panorama.jpg")
+    };
+
+    (function () {
+      const prefersReducedMotion = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+      const connection = navigator.connection || navigator.mozConnection || navigator.webkitConnection;
+      const isSlowDevice = (navigator.hardwareConcurrency && navigator.hardwareConcurrency <= 2) ||
+        (navigator.deviceMemory && navigator.deviceMemory <= 2) ||
+        Boolean(connection && (connection.saveData || /2g/.test(connection.effectiveType || "")));
+
+      const formatFCFA = (val) => new Intl.NumberFormat("fr-FR").format(Math.round(val)) + " FCFA";
+      const buildWhatsAppUrl = (message) =>
+        "https://wa.me/" + CONFIG.whatsappNumero + "?text=" + encodeURIComponent(message);
+
+      /* 1. Injection des données CONFIG & IMAGES */
+      document.querySelectorAll("[data-bind]").forEach((el) => {
+        const key = el.getAttribute("data-bind");
+        if (CONFIG[key] !== undefined) el.textContent = CONFIG[key];
+      });
+
+      document.querySelectorAll("[data-fee]").forEach((el) => {
+        const key = el.getAttribute("data-fee");
+        if (CONFIG.frais[key] !== undefined) {
+          el.textContent = new Intl.NumberFormat("fr-FR").format(CONFIG.frais[key]);
+        }
+      });
+
+      document.querySelectorAll("[data-whatsapp-cta]").forEach((el) => {
+        el.setAttribute("href", buildWhatsAppUrl(CONFIG.whatsappMessageAccueil));
+      });
+
+      const mapsEl = document.querySelector("[data-maps-link]");
+      if (mapsEl) mapsEl.setAttribute("href", CONFIG.mapsUrl);
+
+      document.querySelectorAll("[data-social]").forEach((el) => {
+        const net = el.getAttribute("data-social");
+        if (CONFIG.reseaux[net]) el.setAttribute("href", CONFIG.reseaux[net]);
+      });
+
+      document.querySelectorAll("img[data-img]").forEach((img) => {
+        const key = img.getAttribute("data-img");
+        const src = IMAGES[key];
+        const container = img.closest("[data-media-box]") || img.parentElement;
+
+        const activateFallback = () => {
+          if (container) container.classList.add("is-fallback");
+        };
+
+        if (!src) {
+          activateFallback();
+          return;
+        }
+        img.addEventListener("error", activateFallback, { once: true });
+        img.src = src;
+      });
+
+      /* 2. Menu mobile & ombre d'en-tête */
+      const header = document.getElementById("site-header");
+      const menuToggle = document.getElementById("menu-toggle");
+      const mobileDrawer = document.getElementById("mobile-drawer");
+
+      window.addEventListener("scroll", () => {
+        header.classList.toggle("is-scrolled", window.scrollY > 12);
+      }, { passive: true });
+
+      if (menuToggle && mobileDrawer) {
+        menuToggle.addEventListener("click", () => {
+          const open = mobileDrawer.classList.toggle("is-open");
+          menuToggle.setAttribute("aria-expanded", String(open));
+        });
+
+        mobileDrawer.querySelectorAll("a").forEach((link) => {
+          link.addEventListener("click", () => {
+            mobileDrawer.classList.remove("is-open");
+            menuToggle.setAttribute("aria-expanded", "false");
+          });
+        });
+      }
+
+      /* 3. Compteurs animés au défilement */
+      const counterEls = document.querySelectorAll("[data-counter]");
+      const animateCounter = (el) => {
+        const key = el.getAttribute("data-counter");
+        const target = Number(CONFIG.statistiques[key] || 0);
+        const prefix = el.getAttribute("data-prefix") || "";
+        const suffix = el.getAttribute("data-suffix") || "";
+
+        if (prefersReducedMotion) {
+          el.textContent = prefix + target + suffix;
+          return;
+        }
+
+        const duration = 1100;
+        const start = performance.now();
+        const step = (now) => {
+          const progress = Math.min((now - start) / duration, 1);
+          const eased = 1 - Math.pow(1 - progress, 3);
+          el.textContent = prefix + Math.round(target * eased) + suffix;
+          if (progress < 1) requestAnimationFrame(step);
+        };
+        requestAnimationFrame(step);
+      };
+
+      if ("IntersectionObserver" in window) {
+        const statsObserver = new IntersectionObserver((entries, obs) => {
+          entries.forEach((entry) => {
+            if (entry.isIntersecting) {
+              animateCounter(entry.target);
+              obs.unobserve(entry.target);
+            }
+          });
+        }, { threshold: 0.35 });
+
+        counterEls.forEach((el) => statsObserver.observe(el));
+      } else {
+        counterEls.forEach(animateCounter);
+      }
+
+      /* 4. Frise "Une journée à l'école" révélée au défilement */
+      const timelineEl = document.getElementById("school-timeline");
+      if (timelineEl && "IntersectionObserver" in window && !prefersReducedMotion) {
+        timelineEl.classList.add("js-reveal");
+        const timelineItems = timelineEl.querySelectorAll(".timeline-item");
+        const tlObserver = new IntersectionObserver((entries, obs) => {
+          entries.forEach((entry) => {
+            if (entry.isIntersecting) {
+              entry.target.classList.add("is-visible");
+              obs.unobserve(entry.target);
+            }
+          });
+        }, { threshold: 0.2 });
+        timelineItems.forEach((item) => tlObserver.observe(item));
+      }
+
+      /* 5. Cartes des niveaux avec inclinaison 3D au survol */
+      if (!prefersReducedMotion && window.matchMedia("(hover: hover)").matches) {
+        document.querySelectorAll("[data-tilt-card]").forEach((card) => {
+          card.addEventListener("mousemove", (e) => {
+            const rect = card.getBoundingClientRect();
+            const px = (e.clientX - rect.left) / rect.width - 0.5;
+            const py = (e.clientY - rect.top) / rect.height - 0.5;
+            const rotX = (-py * 7).toFixed(2);
+            const rotY = (px * 7).toFixed(2);
+            card.style.transform = `perspective(900px) rotateX(${rotX}deg) rotateY(${rotY}deg) translateY(-3px)`;
+          });
+          card.addEventListener("mouseleave", () => {
+            card.style.transform = "";
+          });
+        });
+      }
+
+      /* 6. Simulateur de frais de scolarité en FCFA */
+      const levelNames = {
+        maternelle: "Maternelle",
+        primaire: "Primaire",
+        college: "Collège"
+      };
+      let simLevel = "primaire";
+      let simChildren = 1;
+
+      const simLevelBtns = document.querySelectorAll("[data-sim-level]");
+      const simMinusBtn = document.getElementById("sim-minus");
+      const simPlusBtn = document.getElementById("sim-plus");
+      const simChildrenLabel = document.getElementById("sim-children-label");
+      const simTotalEl = document.getElementById("sim-total");
+      const simLevelNameEl = document.getElementById("sim-level-name");
+      const simUnitPriceEl = document.getElementById("sim-unit-price");
+      const simCountSummaryEl = document.getElementById("sim-count-summary");
+      const simDiscountEl = document.getElementById("sim-discount");
+      const simTrancheEl = document.getElementById("sim-tranche");
+      const simWhatsappBtn = document.getElementById("sim-whatsapp-btn");
+
+      const updateSimulator = () => {
+        const unit = CONFIG.frais[simLevel];
+        const gross = unit * simChildren;
+        const discountedCount = Math.max(0, simChildren - 1);
+        const discount = discountedCount * unit * CONFIG.remiseFratrie;
+        const total = gross - discount;
+
+        simLevelBtns.forEach((btn) => {
+          btn.classList.toggle("is-selected", btn.getAttribute("data-sim-level") === simLevel);
+        });
+
+        simChildrenLabel.textContent = simChildren + (simChildren > 1 ? " enfants" : " enfant");
+        simTotalEl.textContent = formatFCFA(total);
+        simLevelNameEl.textContent = levelNames[simLevel];
+        simUnitPriceEl.textContent = formatFCFA(unit) + " / an";
+        simCountSummaryEl.textContent = String(simChildren);
+        simDiscountEl.textContent = discount > 0 ? "− " + formatFCFA(discount) : "0 FCFA";
+        simTrancheEl.textContent = formatFCFA(total / 3);
+
+        const waMsg =
+          `Bonjour ${CONFIG.nomEcole}, je souhaite inscrire ${simChildren} enfant(s) en ${levelNames[simLevel]}. ` +
+          `Votre simulateur indique un total annuel indicatif de ${formatFCFA(total)}` +
+          (discount > 0 ? ` (avec remise fratrie de ${formatFCFA(discount)})` : "") +
+          `. Pouvez-vous me confirmer les places disponibles ?`;
+        simWhatsappBtn.setAttribute("href", buildWhatsAppUrl(waMsg));
+      };
+
+      simLevelBtns.forEach((btn) => {
+        btn.addEventListener("click", () => {
+          simLevel = btn.getAttribute("data-sim-level");
+          updateSimulator();
+        });
+      });
+
+      document.querySelectorAll("[data-select-level]").forEach((btn) => {
+        btn.addEventListener("click", () => {
+          simLevel = btn.getAttribute("data-select-level");
+          updateSimulator();
+          document.getElementById("simulateur").scrollIntoView({ behavior: prefersReducedMotion ? "auto" : "smooth" });
+        });
+      });
+
+      simMinusBtn.addEventListener("click", () => {
+        if (simChildren > 1) {
+          simChildren -= 1;
+          updateSimulator();
+        }
+      });
+
+      simPlusBtn.addEventListener("click", () => {
+        if (simChildren < 8) {
+          simChildren += 1;
+          updateSimulator();
+        }
+      });
+
+      updateSimulator();
+
+      /* 7. FAQ en accordéon */
+      document.querySelectorAll(".faq-trigger").forEach((trigger) => {
+        trigger.addEventListener("click", () => {
+          const item = trigger.closest(".faq-item");
+          const wasOpen = item.classList.contains("is-open");
+
+          document.querySelectorAll(".faq-item").forEach((other) => {
+            other.classList.remove("is-open");
+            other.querySelector(".faq-trigger").setAttribute("aria-expanded", "false");
+          });
+
+          if (!wasOpen) {
+            item.classList.add("is-open");
+            trigger.setAttribute("aria-expanded", "true");
+          }
+        });
+      });
+
+      /* 8. Galerie plein écran avec navigation clavier */
+      const galleryData = [
+        {
+          imgKey: "evenement",
+          title: "Fête de fin d'année & exposition de projets",
+          desc: "Élèves et parents réunis dans la cour pour célébrer les réussites scientifiques, culturelles et bilingues."
+        },
+        {
+          imgKey: "classe",
+          title: "Salles de classe bilingues et lumineuses",
+          desc: "Des espaces ventilés et clairs favorisant l'attention, la prise de parole et l'apprentissage du français et de l'anglais."
+        },
+        {
+          imgKey: "cour",
+          title: "Cour de récréation arborée et sécurisée",
+          desc: "Un campus clos et surveillé où les enfants évoluent en sécurité sous l'ombre des arbres et des vérandas."
+        },
+        {
+          imgKey: "labo",
+          title: "Laboratoire de sciences pratiques",
+          desc: "Initiation expérimentale avec microscopes et matériel pédagogique adapté pour les collégiens."
+        },
+        {
+          imgKey: "bibliotheque",
+          title: "Bibliothèque francophone et anglophone",
+          desc: "Un lieu calme pour développer le goût de la lecture et approfondir les révisions."
+        },
+        {
+          imgKey: "hero",
+          title: "Esprit d'école et fierté de l'uniforme",
+          desc: "Une communauté scolaire unie autour du respect, de la ponctualité et de la bienveillance."
+        }
+      ];
+
+      const lightbox = document.getElementById("lightbox");
+      const lightboxImg = document.getElementById("lightbox-img");
+      const lightboxMediaBox = document.getElementById("lightbox-media-box");
+      const lightboxFallbackTitle = document.getElementById("lightbox-fallback-title");
+      const lightboxTitle = document.getElementById("lightbox-title");
+      const lightboxDesc = document.getElementById("lightbox-desc");
+      const lightboxCounter = document.getElementById("lightbox-counter");
+      const lightboxClose = document.getElementById("lightbox-close");
+      const lightboxPrev = document.getElementById("lightbox-prev");
+      const lightboxNext = document.getElementById("lightbox-next");
+      let currentSlide = 0;
+
+      const renderLightbox = () => {
+        const item = galleryData[currentSlide];
+        const src = IMAGES[item.imgKey];
+        lightboxMediaBox.classList.remove("is-fallback");
+        lightboxImg.alt = item.title;
+        lightboxFallbackTitle.textContent = item.title;
+        lightboxTitle.textContent = item.title;
+        lightboxDesc.textContent = item.desc;
+        lightboxCounter.textContent = (currentSlide + 1) + " / " + galleryData.length;
+
+        if (!src) {
+          lightboxMediaBox.classList.add("is-fallback");
+        } else {
+          lightboxImg.onerror = () => lightboxMediaBox.classList.add("is-fallback");
+          lightboxImg.src = src;
+        }
+      };
+
+      const openLightbox = (index) => {
+        currentSlide = index;
+        renderLightbox();
+        lightbox.classList.add("is-open");
+        document.body.style.overflow = "hidden";
+        lightboxClose.focus();
+      };
+
+      const closeLightbox = () => {
+        lightbox.classList.remove("is-open");
+        document.body.style.overflow = "";
+      };
+
+      document.querySelectorAll("[data-gallery-index]").forEach((card) => {
+        card.addEventListener("click", () => {
+          openLightbox(Number(card.getAttribute("data-gallery-index")));
+        });
+      });
+
+      lightboxClose.addEventListener("click", closeLightbox);
+      lightboxPrev.addEventListener("click", () => {
+        currentSlide = (currentSlide - 1 + galleryData.length) % galleryData.length;
+        renderLightbox();
+      });
+      lightboxNext.addEventListener("click", () => {
+        currentSlide = (currentSlide + 1) % galleryData.length;
+        renderLightbox();
+      });
+      lightbox.addEventListener("click", (e) => {
+        if (e.target === lightbox) closeLightbox();
+      });
+
+      document.addEventListener("keydown", (e) => {
+        if (!lightbox.classList.contains("is-open")) return;
+        if (e.key === "Escape") closeLightbox();
+        if (e.key === "ArrowLeft") {
+          currentSlide = (currentSlide - 1 + galleryData.length) % galleryData.length;
+          renderLightbox();
+        }
+        if (e.key === "ArrowRight") {
+          currentSlide = (currentSlide + 1) % galleryData.length;
+          renderLightbox();
+        }
+      });
+
+      /* 9. Formulaire de contact validé -> WhatsApp */
+      const contactForm = document.getElementById("contact-form");
+      const formFeedback = document.getElementById("form-feedback");
+      contactForm.addEventListener("submit", (e) => {
+        e.preventDefault();
+        const name = document.getElementById("parent-name").value.trim();
+        const phone = document.getElementById("parent-phone").value.trim();
+        const level = document.getElementById("child-level").value;
+        const msg = document.getElementById("parent-msg").value.trim();
+
+        if (!name || !phone) {
+          formFeedback.textContent = "Merci d'indiquer votre nom et votre numéro de téléphone.";
+          formFeedback.classList.add("is-visible");
+          return;
+        }
+
+        const fullMsg =
+          `Bonjour ${CONFIG.nomEcole}, je suis ${name} (${phone}). ` +
+          `Je souhaite des informations pour une inscription en ${level}. ` +
+          (msg ? msg : "Merci de me rappeler.");
+
+        formFeedback.textContent = "Demande prête — redirection vers WhatsApp pour envoi immédiat.";
+        formFeedback.classList.add("is-visible");
+        window.location.href = buildWhatsAppUrl(fullMsg);
+      });
+
+      /* 10. Curseur personnalisé sur ordinateur uniquement */
+      const cursorEl = document.getElementById("custom-cursor");
+      if (cursorEl && !prefersReducedMotion && window.matchMedia("(hover: hover) and (pointer: fine)").matches) {
+        let cx = -100, cy = -100, tx = -100, ty = -100;
+        let cursorStarted = false;
+
+        document.addEventListener("mousemove", (e) => {
+          tx = e.clientX;
+          ty = e.clientY;
+          if (!cursorStarted) {
+            cx = tx;
+            cy = ty;
+            cursorStarted = true;
+            cursorEl.classList.add("is-active");
+          }
+          const interactive = e.target.closest("a, button, input, select, textarea, [data-tilt-card]");
+          cursorEl.classList.toggle("is-hover", Boolean(interactive));
+        }, { passive: true });
+
+        document.addEventListener("mouseleave", () => {
+          cursorEl.classList.remove("is-active");
+          cursorStarted = false;
+        });
+
+        const loopCursor = () => {
+          if (cursorStarted) {
+            cx += (tx - cx) * 0.24;
+            cy += (ty - cy) * 0.24;
+            cursorEl.style.transform = `translate3d(${cx - 13}px, ${cy - 13}px, 0)`;
+          }
+          requestAnimationFrame(loopCursor);
+        };
+        requestAnimationFrame(loopCursor);
+      }
+
+      /* =====================================================================
+         SCÈNES 3D THREE.JS (DÉMARRAGE DIFFÉRÉ APRÈS RENDU DU TEXTE)
+         ===================================================================== */
+      const isSoftwareGl = (() => {
+        try {
+          const testCanvas = document.createElement("canvas");
+          const gl = testCanvas.getContext("webgl2") || testCanvas.getContext("webgl");
+          if (!gl) return true;
+          const ext = gl.getExtension("WEBGL_debug_renderer_info");
+          const gpu = ext ? String(gl.getParameter(ext.UNMASKED_RENDERER_WEBGL)) : "";
+          gl.getExtension("WEBGL_lose_context")?.loseContext();
+          return /SwiftShader|llvmpipe|softpipe|Software|Basic Render/i.test(gpu);
+        } catch {
+          return true;
+        }
+      })();
+
+      function initHeroThreeScene() {
+        const mount = document.getElementById("hero-3d-mount");
+        if (!mount || typeof THREE === "undefined" || prefersReducedMotion || isSlowDevice) return;
+
+        let renderer;
+        try {
+          renderer = new THREE.WebGLRenderer({ alpha: true, antialias: !isSoftwareGl, powerPreference: "low-power" });
+        } catch {
+          return;
+        }
+
+        const scene = new THREE.Scene();
+        const camera = new THREE.PerspectiveCamera(45, mount.clientWidth / Math.max(mount.clientHeight, 1), 0.1, 60);
+        camera.position.set(0, 0, 12);
+
+        renderer.setPixelRatio(isSoftwareGl ? 1 : Math.min(window.devicePixelRatio, 1.75));
+        renderer.setSize(mount.clientWidth, mount.clientHeight);
+        renderer.outputEncoding = THREE.sRGBEncoding;
+        mount.appendChild(renderer.domElement);
+
+        const hemi = new THREE.HemisphereLight(0xfff8e6, 0x091b30, 0.9);
+        const key = new THREE.DirectionalLight(0xfff1cc, 1.1);
+        key.position.set(6, 8, 9);
+        const rim = new THREE.DirectionalLight(0x4a8be0, 0.7);
+        rim.position.set(-7, -4, 4);
+        scene.add(hemi, key, rim);
+
+        const navyMat = new THREE.MeshStandardMaterial({ color: 0x164175, roughness: 0.35, metalness: 0.15 });
+        const goldMat = new THREE.MeshStandardMaterial({ color: 0xf4b400, roughness: 0.25, metalness: 0.35 });
+        const pageMat = new THREE.MeshStandardMaterial({ color: 0xf8fafc, roughness: 0.7, metalness: 0.0 });
+        const woodMat = new THREE.MeshStandardMaterial({ color: 0xd9a86c, roughness: 0.65, metalness: 0.0 });
+        const darkMat = new THREE.MeshStandardMaterial({ color: 0x0f2a4a, roughness: 0.45, metalness: 0.1 });
+
+        /* Modèles composites THREE.Group (3+ parties distinctes chacun) */
+        function createBookGroup(coverMat) {
+          const g = new THREE.Group();
+          const leftCover = new THREE.Mesh(new THREE.BoxGeometry(0.95, 1.25, 0.07), coverMat);
+          leftCover.position.set(-0.46, 0, 0);
+          leftCover.rotation.y = 0.28;
+          const rightCover = new THREE.Mesh(new THREE.BoxGeometry(0.95, 1.25, 0.07), coverMat);
+          rightCover.position.set(0.46, 0, 0);
+          rightCover.rotation.y = -0.28;
+          const spine = new THREE.Mesh(new THREE.CylinderGeometry(0.08, 0.08, 1.25, 10), goldMat);
+          const pagesL = new THREE.Mesh(new THREE.BoxGeometry(0.85, 1.14, 0.09), pageMat);
+          pagesL.position.set(-0.44, 0, 0.07);
+          pagesL.rotation.y = 0.28;
+          const pagesR = new THREE.Mesh(new THREE.BoxGeometry(0.85, 1.14, 0.09), pageMat);
+          pagesR.position.set(0.44, 0, 0.07);
+          pagesR.rotation.y = -0.28;
+          g.add(leftCover, rightCover, spine, pagesL, pagesR);
+          return g;
+        }
+
+        function createPencilGroup(bodyMat) {
+          const g = new THREE.Group();
+          const shaft = new THREE.Mesh(new THREE.CylinderGeometry(0.11, 0.11, 1.55, 6), bodyMat);
+          const ferrule = new THREE.Mesh(new THREE.CylinderGeometry(0.115, 0.115, 0.18, 12), goldMat);
+          ferrule.position.y = 0.86;
+          const eraser = new THREE.Mesh(new THREE.CylinderGeometry(0.105, 0.105, 0.18, 12), pageMat);
+          eraser.position.y = 1.03;
+          const cone = new THREE.Mesh(new THREE.ConeGeometry(0.11, 0.34, 6), woodMat);
+          cone.position.y = -0.94;
+          cone.rotation.x = Math.PI;
+          const lead = new THREE.Mesh(new THREE.ConeGeometry(0.04, 0.13, 6), darkMat);
+          lead.position.y = -1.07;
+          lead.rotation.x = Math.PI;
+          g.add(shaft, ferrule, eraser, cone, lead);
+          return g;
+        }
+
+        function createStarGroup() {
+          const g = new THREE.Group();
+          const shape = new THREE.Shape();
+          const outer = 0.56, inner = 0.26;
+          for (let i = 0; i < 10; i++) {
+            const r = i % 2 === 0 ? outer : inner;
+            const a = (i / 10) * Math.PI * 2 - Math.PI / 2;
+            if (i === 0) shape.moveTo(Math.cos(a) * r, Math.sin(a) * r);
+            else shape.lineTo(Math.cos(a) * r, Math.sin(a) * r);
+          }
+          shape.closePath();
+          const starGeo = new THREE.ExtrudeGeometry(shape, { depth: 0.12, bevelEnabled: true, bevelThickness: 0.04, bevelSize: 0.03, bevelSegments: 2 });
+          starGeo.center();
+          const core = new THREE.Mesh(starGeo, goldMat);
+          const ring = new THREE.Mesh(new THREE.TorusGeometry(0.68, 0.035, 8, 28), navyMat);
+          const cap = new THREE.Mesh(new THREE.OctahedronGeometry(0.14), pageMat);
+          cap.position.z = 0.11;
+          g.add(core, ring, cap);
+          return g;
+        }
+
+        const cluster = new THREE.Group();
+        scene.add(cluster);
+
+        const items = [
+          { mesh: createBookGroup(navyMat), pos: [3.6, 1.9, -1.2], speed: 0.7, amp: 0.25 },
+          { mesh: createPencilGroup(goldMat), pos: [5.0, -1.4, -0.5], speed: 0.9, amp: 0.30 },
+          { mesh: createStarGroup(), pos: [2.2, -2.1, -1.8], speed: 0.65, amp: 0.22 },
+          { mesh: createPencilGroup(navyMat), pos: [-4.8, 2.1, -2.5], speed: 0.8, amp: 0.20 },
+          { mesh: createStarGroup(), pos: [-4.2, -2.0, -2.2], speed: 0.75, amp: 0.22 },
+          { mesh: createBookGroup(goldMat), pos: [5.4, 0.4, -3.2], speed: 0.6, amp: 0.18 }
+        ];
+
+        items.forEach((it, idx) => {
+          it.mesh.position.set(it.pos[0], it.pos[1], it.pos[2]);
+          it.mesh.rotation.set(idx * 0.5, idx * 0.8, idx * 0.3);
+          it.baseY = it.pos[1];
+          cluster.add(it.mesh);
+        });
+
+        let targetX = 0, targetY = 0;
+        window.addEventListener("mousemove", (e) => {
+          targetX = (e.clientX / window.innerWidth - 0.5) * 1.1;
+          targetY = -(e.clientY / window.innerHeight - 0.5) * 0.8;
+        }, { passive: true });
+
+        window.addEventListener("deviceorientation", (e) => {
+          if (e.gamma !== null && e.beta !== null) {
+            targetX = THREE.MathUtils.clamp(e.gamma / 45, -0.8, 0.8);
+            targetY = THREE.MathUtils.clamp((e.beta - 45) / 45, -0.6, 0.6);
+          }
+        }, { passive: true });
+
+        window.addEventListener("resize", () => {
+          const w = mount.clientWidth;
+          const h = Math.max(mount.clientHeight, 1);
+          camera.aspect = w / h;
+          camera.updateProjectionMatrix();
+          renderer.setSize(w, h);
+        });
+
+        let heroVisible = true;
+        if ("IntersectionObserver" in window) {
+          new IntersectionObserver((entries) => {
+            heroVisible = entries[0].isIntersecting;
+          }).observe(document.getElementById("accueil"));
+        }
+
+        const clock = new THREE.Clock();
+        mount.classList.add("is-ready");
+
+        function animateHero() {
+          if (heroVisible) {
+            const dt = Math.min(clock.getDelta(), 0.05);
+            const t = clock.elapsedTime;
+            const damp = 1 - Math.exp(-4.5 * dt);
+
+            cluster.rotation.y += (targetX * 0.35 - cluster.rotation.y) * damp;
+            cluster.rotation.x += (-targetY * 0.25 - cluster.rotation.x) * damp;
+
+            for (let i = 0; i < items.length; i++) {
+              const it = items[i];
+              it.mesh.position.y = it.baseY + Math.sin(t * it.speed + i) * it.amp;
+              it.mesh.rotation.y += dt * 0.25 * (i % 2 === 0 ? 1 : -1);
+            }
+
+            renderer.render(scene, camera);
+          } else {
+            clock.getDelta();
+          }
+
+          if (isSoftwareGl) {
+            setTimeout(() => requestAnimationFrame(animateHero), 70);
+          } else {
+            requestAnimationFrame(animateHero);
+          }
+        }
+        animateHero();
+      }
+
+      /* =====================================================================
+         VISITE VIRTUELLE 360° DU CAMPUS (THREE.JS PANORAMA PROCÉDURAL + IMAGE)
+         ===================================================================== */
+      function initPanoramaTour() {
+        const viewport = document.getElementById("tour-viewport");
+        const mount = document.getElementById("tour-canvas-mount");
+        const titleEl = document.getElementById("tour-scene-title");
+        const descEl = document.getElementById("tour-scene-desc");
+        const tabBtns = document.querySelectorAll(".tour-tab");
+        const hotspotEls = {
+          classe: document.getElementById("hotspot-classe"),
+          cour: document.getElementById("hotspot-cour"),
+          bibliotheque: document.getElementById("hotspot-bibliotheque")
+        };
+
+        const scenesMeta = {
+          classe: {
+            title: "Salle de classe bilingue",
+            desc: "Grandes fenêtres ventilées, mobilier en bois soigné, tableau double affichage français-anglais et effectifs limités.",
+            yaw: 0,
+            hotspots: {
+              classe: { lon: 15, lat: -5 },
+              cour: { lon: 115, lat: -8 },
+              bibliotheque: { lon: -95, lat: -6 }
+            }
+          },
+          cour: {
+            title: "Cour de récréation ombragée",
+            desc: "Espace propre et sécurisé avec palmiers, vérandas ombragées, marquages sportifs et point d'eau potable.",
+            yaw: 95,
+            hotspots: {
+              cour: { lon: 95, lat: -4 },
+              classe: { lon: -10, lat: -6 },
+              bibliotheque: { lon: 205, lat: -6 }
+            }
+          },
+          bibliotheque: {
+            title: "Bibliothèque francophone & anglophone",
+            desc: "Rayonnages classés par âge, tables de lecture en bois naturel et atmosphère paisible pour la lecture.",
+            yaw: -90,
+            hotspots: {
+              bibliotheque: { lon: -90, lat: -4 },
+              classe: { lon: 25, lat: -6 },
+              cour: { lon: -195, lat: -8 }
+            }
+          }
+        };
+
+        let activeScene = "classe";
+
+        /* Générateur de panorama équirectangulaire 360° zéro-404 pour chaque pièce */
+        function createPanoramaTexture(sceneKey) {
+          const canvas = document.createElement("canvas");
+          canvas.width = 2048;
+          canvas.height = 1024;
+          const ctx = canvas.getContext("2d");
+
+          if (sceneKey === "cour") {
+            const sky = ctx.createLinearGradient(0, 0, 0, 520);
+            sky.addColorStop(0, "#1E66A8");
+            sky.addColorStop(0.6, "#7AC2F0");
+            sky.addColorStop(1, "#FDE8B4");
+            ctx.fillStyle = sky;
+            ctx.fillRect(0, 0, 2048, 520);
+
+            const ground = ctx.createLinearGradient(0, 520, 0, 1024);
+            ground.addColorStop(0, "#D8CFC0");
+            ground.addColorStop(1, "#B8AB98");
+            ctx.fillStyle = ground;
+            ctx.fillRect(0, 520, 2048, 504);
+
+            // Pavés de cour
+            ctx.strokeStyle = "rgba(15,42,74,0.12)";
+            ctx.lineWidth = 2;
+            for (let x = 0; x < 2048; x += 96) {
+              ctx.beginPath();
+              ctx.moveTo(x, 520);
+              ctx.lineTo(x - 140, 1024);
+              ctx.stroke();
+            }
+
+            // Bâtiments scolaires à arcades tout autour
+            for (let b = 0; b < 4; b++) {
+              const bx = b * 512 + 30;
+              ctx.fillStyle = "#F7F9FC";
+              ctx.fillRect(bx, 310, 440, 220);
+              ctx.fillStyle = "#0F2A4A";
+              ctx.fillRect(bx, 292, 440, 22);
+              ctx.fillStyle = "#F4B400";
+              ctx.fillRect(bx, 314, 440, 8);
+
+              for (let w = 0; w < 4; w++) {
+                ctx.fillStyle = "#163B66";
+                ctx.fillRect(bx + 36 + w * 102, 355, 68, 96);
+                ctx.fillStyle = "#8AC8EE";
+                ctx.fillRect(bx + 44 + w * 102, 363, 52, 80);
+              }
+            }
+
+            // Palmiers tropicaux
+            [490, 1020, 1560].forEach((tx) => {
+              ctx.fillStyle = "#6F5438";
+              ctx.fillRect(tx - 10, 260, 20, 270);
+              ctx.fillStyle = "#2E6F40";
+              for (let a = 0; a < 7; a++) {
+                ctx.save();
+                ctx.translate(tx, 260);
+                ctx.rotate(-1.2 + a * 0.42);
+                ctx.beginPath();
+                ctx.ellipse(65, 0, 75, 16, 0, 0, Math.PI * 2);
+                ctx.fill();
+                ctx.restore();
+              }
+            });
+          } else if (sceneKey === "bibliotheque") {
+            ctx.fillStyle = "#F5EFE6";
+            ctx.fillRect(0, 0, 2048, 260); // Plafond
+            ctx.fillStyle = "#F8F3EA";
+            ctx.fillRect(0, 260, 2048, 360); // Murs
+            ctx.fillStyle = "#A9794A";
+            ctx.fillRect(0, 620, 2048, 404); // Parquet chaud
+
+            // Rayonnages de livres
+            [90, 560, 1280, 1700].forEach((sx) => {
+              ctx.fillStyle = "#7D4E24";
+              ctx.fillRect(sx, 280, 320, 340);
+              for (let shelf = 0; shelf < 4; shelf++) {
+                const sy = 300 + shelf * 80;
+                ctx.fillStyle = "#5B3616";
+                ctx.fillRect(sx + 10, sy + 56, 300, 10);
+                for (let bk = 0; bk < 18; bk++) {
+                  const palette = ["#0F2A4A", "#F4B400", "#1D8F4E", "#B23A48", "#2B5B84"];
+                  ctx.fillStyle = palette[(bk + shelf) % palette.length];
+                  ctx.fillRect(sx + 16 + bk * 16, sy + (bk % 3) * 4, 13, 56 - (bk % 3) * 4);
+                }
+              }
+            });
+
+            // Grandes fenêtres cintrées lumineuses
+            [960].forEach((wx) => {
+              ctx.fillStyle = "#BEE3F8";
+              ctx.fillRect(wx, 290, 240, 270);
+              ctx.strokeStyle = "#7D4E24";
+              ctx.lineWidth = 10;
+              ctx.strokeRect(wx, 290, 240, 270);
+            });
+
+            // Tables de lecture
+            [420, 1180].forEach((tbx) => {
+              ctx.fillStyle = "#C9965B";
+              ctx.fillRect(tbx, 700, 360, 34);
+              ctx.fillStyle = "#8C5B2B";
+              ctx.fillRect(tbx + 25, 734, 24, 140);
+              ctx.fillRect(tbx + 310, 734, 24, 140);
+            });
+          } else {
+            // Salle de classe bilingue
+            ctx.fillStyle = "#F4F6F9";
+            ctx.fillRect(0, 0, 2048, 220);
+            ctx.fillStyle = "#FDFBF5";
+            ctx.fillRect(0, 220, 2048, 420);
+            ctx.fillStyle = "#C8CED6";
+            ctx.fillRect(0, 640, 2048, 384);
+
+            // Soubassement bleu marine
+            ctx.fillStyle = "#0F2A4A";
+            ctx.fillRect(0, 560, 2048, 80);
+
+            // Grand tableau bilingue central
+            ctx.fillStyle = "#183B2B";
+            ctx.fillRect(680, 290, 640, 220);
+            ctx.strokeStyle = "#8B5A2B";
+            ctx.lineWidth = 14;
+            ctx.strokeRect(680, 290, 640, 220);
+            ctx.fillStyle = "#FFFFFF";
+            ctx.font = "bold 30px sans-serif";
+            ctx.fillText("FRANÇAIS · ENGLISH · MATHS", 785, 360);
+            ctx.fillStyle = "#F4B400";
+            ctx.font = "24px sans-serif";
+            ctx.fillText("Bienvenue à DEMO ÉCOLE — Porto-Novo", 785, 420);
+
+            // Fenêtres lumineuses
+            [180, 1460].forEach((wx) => {
+              ctx.fillStyle = "#D6EEFC";
+              ctx.fillRect(wx, 280, 340, 230);
+              ctx.strokeStyle = "#9C6B3B";
+              ctx.lineWidth = 10;
+              ctx.strokeRect(wx, 280, 340, 230);
+            });
+
+            // Bancs d'élèves en bois
+            for (let d = 0; d < 4; d++) {
+              const dx = 520 + d * 260;
+              ctx.fillStyle = "#B87D44";
+              ctx.fillRect(dx, 690, 190, 36);
+              ctx.fillStyle = "#6E4722";
+              ctx.fillRect(dx + 18, 726, 16, 110);
+              ctx.fillRect(dx + 156, 726, 16, 110);
+            }
+          }
+
+          const tex = new THREE.CanvasTexture(canvas);
+          tex.encoding = THREE.sRGBEncoding;
+          return tex;
+        }
+
+        const setSceneMeta = (key) => {
+          activeScene = key;
+          const meta = scenesMeta[key];
+          titleEl.textContent = meta.title;
+          descEl.textContent = meta.desc;
+          tabBtns.forEach((btn) => {
+            const isSel = btn.getAttribute("data-tour-scene") === key;
+            btn.classList.toggle("is-active", isSel);
+            btn.setAttribute("aria-selected", String(isSel));
+          });
+          Object.keys(hotspotEls).forEach((hk) => {
+            hotspotEls[hk].classList.toggle("is-active", hk === key);
+          });
+        };
+
+        if (typeof THREE === "undefined") {
+          tabBtns.forEach((btn) => btn.addEventListener("click", () => setSceneMeta(btn.getAttribute("data-tour-scene"))));
+          return;
+        }
+
+        let renderer;
+        try {
+          renderer = new THREE.WebGLRenderer({ antialias: !isSoftwareGl, powerPreference: "high-performance" });
+        } catch {
+          return;
+        }
+
+        const scene = new THREE.Scene();
+        const camera = new THREE.PerspectiveCamera(72, viewport.clientWidth / Math.max(viewport.clientHeight, 1), 0.1, 100);
+        camera.target = new THREE.Vector3(0, 0, 0);
+
+        renderer.setPixelRatio(isSoftwareGl ? 1 : Math.min(window.devicePixelRatio, 2));
+        renderer.setSize(viewport.clientWidth, viewport.clientHeight);
+        renderer.outputEncoding = THREE.sRGBEncoding;
+        mount.appendChild(renderer.domElement);
+
+        const sphereGeo = new THREE.SphereGeometry(20, 48, 32);
+        sphereGeo.scale(-1, 1, 1);
+
+        const textures = {
+          classe: createPanoramaTexture("classe"),
+          cour: createPanoramaTexture("cour"),
+          bibliotheque: createPanoramaTexture("bibliotheque")
+        };
+
+        // Si le client fournit une photo panorama.jpg valide, elle s'applique sur la vue "cour"
+        if (IMAGES.panorama) {
+          new THREE.TextureLoader().load(IMAGES.panorama, (loadedTex) => {
+            loadedTex.encoding = THREE.sRGBEncoding;
+            textures.cour = loadedTex;
+            if (activeScene === "cour") {
+              sphereMat.map = loadedTex;
+              sphereMat.needsUpdate = true;
+            }
+          });
+        }
+
+        const sphereMat = new THREE.MeshBasicMaterial({ map: textures.classe });
+        const sphere = new THREE.Mesh(sphereGeo, sphereMat);
+        scene.add(sphere);
+
+        let isDragging = false;
+        let startX = 0, startY = 0;
+        let lon = 0, lat = 0;
+        let targetLon = 0, targetLat = 0;
+        let downLon = 0, downLat = 0;
+        const _projVec = new THREE.Vector3();
+
+        const switchScene = (key) => {
+          setSceneMeta(key);
+          sphereMat.map = textures[key];
+          sphereMat.needsUpdate = true;
+          targetLon = scenesMeta[key].yaw;
+          targetLat = 0;
+        };
+
+        tabBtns.forEach((btn) => {
+          btn.addEventListener("click", () => switchScene(btn.getAttribute("data-tour-scene")));
+        });
+
+        Object.keys(hotspotEls).forEach((hk) => {
+          hotspotEls[hk].addEventListener("click", (e) => {
+            e.stopPropagation();
+            switchScene(hk);
+          });
+        });
+
+        viewport.addEventListener("pointerdown", (e) => {
+          if (e.target.closest(".tour-hotspot")) return;
+          isDragging = true;
+          startX = e.clientX;
+          startY = e.clientY;
+          downLon = targetLon;
+          downLat = targetLat;
+        });
+
+        window.addEventListener("pointermove", (e) => {
+          if (!isDragging) return;
+          targetLon = (startX - e.clientX) * 0.22 + downLon;
+          targetLat = THREE.MathUtils.clamp((e.clientY - startY) * 0.18 + downLat, -42, 42);
+        }, { passive: true });
+
+        window.addEventListener("pointerup", () => {
+          isDragging = false;
+        });
+
+        window.addEventListener("resize", () => {
+          const w = viewport.clientWidth;
+          const h = Math.max(viewport.clientHeight, 1);
+          camera.aspect = w / h;
+          camera.updateProjectionMatrix();
+          renderer.setSize(w, h);
+        });
+
+        let tourVisible = false;
+        if ("IntersectionObserver" in window) {
+          new IntersectionObserver((entries) => {
+            tourVisible = entries[0].isIntersecting;
+          }).observe(viewport);
+        } else {
+          tourVisible = true;
+        }
+
+        function updateHotspots() {
+          const meta = scenesMeta[activeScene].hotspots;
+          const w = viewport.clientWidth;
+          const h = viewport.clientHeight;
+
+          Object.keys(meta).forEach((key) => {
+            const el = hotspotEls[key];
+            const hPhi = THREE.MathUtils.degToRad(90 - meta[key].lat);
+            const hTheta = THREE.MathUtils.degToRad(meta[key].lon);
+            _projVec.set(
+              15 * Math.sin(hPhi) * Math.cos(hTheta),
+              15 * Math.cos(hPhi),
+              15 * Math.sin(hPhi) * Math.sin(hTheta)
+            );
+            _projVec.project(camera);
+
+            if (_projVec.z > 1) {
+              el.style.opacity = "0";
+              el.style.pointerEvents = "none";
+            } else {
+              const sx = (_projVec.x * 0.5 + 0.5) * w;
+              const sy = (-_projVec.y * 0.5 + 0.5) * h;
+              el.style.left = Math.max(70, Math.min(w - 70, sx)) + "px";
+              el.style.top = Math.max(36, Math.min(h - 36, sy)) + "px";
+              el.style.opacity = "1";
+              el.style.pointerEvents = "auto";
+            }
+          });
+        }
+
+        const tourClock = new THREE.Clock();
+        function animateTour() {
+          if (tourVisible) {
+            const dt = Math.min(tourClock.getDelta(), 0.05);
+            if (!isDragging && !prefersReducedMotion) {
+              targetLon += dt * 4.5;
+            }
+            const damp = 1 - Math.exp(-8 * dt);
+            lon += (targetLon - lon) * damp;
+            lat += (targetLat - lat) * damp;
+
+            const phi = THREE.MathUtils.degToRad(90 - lat);
+            const theta = THREE.MathUtils.degToRad(lon);
+            camera.target.set(
+              10 * Math.sin(phi) * Math.cos(theta),
+              10 * Math.cos(phi),
+              10 * Math.sin(phi) * Math.sin(theta)
+            );
+            camera.lookAt(camera.target);
+            renderer.render(scene, camera);
+            updateHotspots();
+          } else {
+            tourClock.getDelta();
+          }
+
+          if (isSoftwareGl) {
+            setTimeout(() => requestAnimationFrame(animateTour), 75);
+          } else {
+            requestAnimationFrame(animateTour);
+          }
+        }
+        animateTour();
+      }
+
+      window.addEventListener("DOMContentLoaded", () => {
+        const startThree = () => {
+          initHeroThreeScene();
+          initPanoramaTour();
+        };
+        if (typeof THREE !== "undefined") {
+          startThree();
+        } else {
+          window.addEventListener("load", startThree, { once: true });
+        }
+      });
+    })();
+  </script>
+</body>
+</html>

@@ -1,0 +1,6 @@
+{
+  "name": "DEMO ÉCOLE",
+  "description": "Site vitrine premium de démonstration pour un complexe scolaire privé bilingue à Porto-Novo, Bénin.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
